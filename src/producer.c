@@ -1,26 +1,32 @@
+/*
+ * producer.c - Üretici iş parçacığı.
+ *
+ * Her w->ms milisaniyede bir tamsayı üretir ve çıkış tamponuna ekler.
+ * Tampon doluysa acquire içinde boş yer açılana kadar uyur.
+ */
 #include "common/system.h"
+#include "common/utils.h"
 
-/* Dairesel dizinin sonuna ekle. İşçi sayısı ile sıra numarası
-   birleştirildiğinde her üreticinin değer dizisi farklı olur. */
 void *producer(void *arg) {
     Worker *w = arg;
     Buffer *b = w->output;
+    /* Başlangıç değeri işçi numarası, artış işçi sayısıdır. Böylece her
+       üreticinin değer dizisi farklı olur. */
     int value = (int)(w - sys.workers) + 1;
+
     /* Başlangıç anı ana iş parçacığı tarafından yayımlanana kadar bekle. */
     pthread_mutex_lock(&sys.state);
     pthread_mutex_unlock(&sys.state);
+
     for (;;) {
         delay_ms(w->ms);
-        if (!acquire(w, b, 1)) break;
-        int tail = (b->head + b->count) % b->capacity;
-        b->items[tail] = value;
-        b->count++;
-        b->added++;
-        pthread_mutex_lock(&sys.state);
-        w->produced++;
-        event("%s üretti %d -> %c (%d/%d)", w->id, value, b->name, b->count, b->capacity);
-        release(w, b);
-        pthread_mutex_unlock(&sys.state);
+        Result r = acquire(w, b, 1);
+        if (r == STOPPED) break;
+        if (r == ACQUIRED) {
+            /* Kritik bölge: tampon yalnızca sahibi tarafından değiştirilir. */
+            buffer_put(b, value);
+            finish_put(w, b, value);
+        }
         value += sys.size;
     }
     return NULL;

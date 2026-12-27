@@ -1,0 +1,2031 @@
+     0.000 ms | Başlangıç: 4 işçi, 5 saniye
+     0.070 ms | C1 bekliyor: A tamponu boş
+     0.138 ms | C2 bekliyor: B tamponu boş
+    10.578 ms | P2 B kilidini aldı
+    10.596 ms | P2 üretti 2 -> B (1/2)
+    10.598 ms | P2 B kilidini bıraktı
+    10.639 ms | C2 B kilidini aldı
+    10.642 ms | C2 tüketti B -> 2 (0/2)
+    10.643 ms | C2 B kilidini bıraktı
+    10.649 ms | P1 A kilidini aldı
+    10.652 ms | P1 üretti 1 -> A (1/2)
+    10.653 ms | P1 A kilidini bıraktı
+    10.661 ms | C1 A kilidini aldı
+    10.662 ms | C1 tüketti A -> 1 (0/2)
+    10.664 ms | C1 A kilidini bıraktı
+    21.047 ms | P1 A kilidini aldı
+    21.064 ms | P1 üretti 5 -> A (1/2)
+    21.068 ms | P1 A kilidini bıraktı
+    21.106 ms | C1 B kilidini aldı
+    21.115 ms | C1 üretti 2 -> B (1/2)
+    21.119 ms | C1 B kilidini bıraktı
+    21.122 ms | C1 A kilidini aldı
+    21.125 ms | C1 tüketti A -> 5 (0/2)
+    21.129 ms | C1 A kilidini bıraktı
+    21.139 ms | P2 B kilidini aldı
+    21.146 ms | P2 üretti 6 -> B (2/2)
+    21.149 ms | P2 B kilidini bıraktı
+    21.161 ms | C2 A kilidini aldı
+    21.166 ms | C2 üretti 3 -> A (1/2)
+    21.169 ms | C2 A kilidini bıraktı
+    21.172 ms | C2 B kilidini aldı
+    21.175 ms | C2 tüketti B -> 2 (1/2)
+    21.178 ms | C2 B kilidini bıraktı
+    31.600 ms | P1 A kilidini aldı
+    31.620 ms | P1 üretti 9 -> A (2/2)
+    31.625 ms | P1 A kilidini bıraktı
+    31.685 ms | C2 bekliyor: A tamponu dolu
+    31.705 ms | P2 B kilidini aldı
+    31.709 ms | P2 üretti 10 -> B (2/2)
+    31.713 ms | P2 B kilidini bıraktı
+    31.732 ms | C1 bekliyor: B tamponu dolu
+    42.349 ms | P2 bekliyor: B tamponu dolu
+    42.398 ms | P1 bekliyor: A tamponu dolu
+    50.644 ms | KİLİTLENME #1: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 18.9 ms)
+    50.678 ms |   C1 -> B tamponu -> C2
+    50.683 ms |   C2 -> A tamponu -> C1
+    50.689 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (8.3 ms)
+    50.696 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (8.3 ms)
+    50.703 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (19.0 ms)
+    50.710 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (19.0 ms)
+    50.716 ms |   Kurtarma: C1 geri çekilecek
+    50.916 ms | C1 vazgeçti: 5 değeri atıldı
+    50.932 ms | C1 A kilidini aldı
+    50.937 ms | C1 tüketti A -> 3 (1/2)
+    50.940 ms | C1 A kilidini bıraktı
+    50.962 ms | P1 A kilidini aldı
+    50.978 ms | P1 üretti 13 -> A (2/2)
+    50.985 ms | P1 A kilidini bıraktı
+    61.407 ms | P1 bekliyor: A tamponu dolu
+    61.447 ms | C1 bekliyor: B tamponu dolu
+   101.516 ms | KİLİTLENME #2: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+   101.531 ms |   C1 -> B tamponu -> C2
+   101.536 ms |   C2 -> A tamponu -> C1
+   101.543 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+   101.552 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (59.2 ms)
+   101.559 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+   101.567 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (69.9 ms)
+   101.573 ms |   Kurtarma: C2 geri çekilecek
+   101.816 ms | C2 vazgeçti: 2 değeri atıldı
+   101.831 ms | C2 B kilidini aldı
+   101.835 ms | C2 tüketti B -> 6 (1/2)
+   101.840 ms | C2 B kilidini bıraktı
+   101.940 ms | C1 B kilidini aldı
+   101.969 ms | C1 üretti 4 -> B (2/2)
+   101.974 ms | C1 B kilidini bıraktı
+   101.986 ms | C1 A kilidini aldı
+   101.990 ms | C1 tüketti A -> 9 (1/2)
+   101.995 ms | C1 A kilidini bıraktı
+   102.026 ms | P1 A kilidini aldı
+   102.031 ms | P1 üretti 17 -> A (2/2)
+   102.035 ms | P1 A kilidini bıraktı
+   112.275 ms | C2 bekliyor: A tamponu dolu
+   112.318 ms | P1 bekliyor: A tamponu dolu
+   112.364 ms | C1 bekliyor: B tamponu dolu
+   152.056 ms | KİLİTLENME #3: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+   152.072 ms |   C1 -> B tamponu -> C2
+   152.077 ms |   C2 -> A tamponu -> C1
+   152.083 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.8 ms)
+   152.493 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (110.1 ms)
+   152.502 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+   152.509 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.2 ms)
+   152.515 ms |   Kurtarma: C1 geri çekilecek
+   152.712 ms | C1 vazgeçti: 9 değeri atıldı
+   152.731 ms | C1 A kilidini aldı
+   152.737 ms | C1 tüketti A -> 13 (1/2)
+   152.743 ms | C1 A kilidini bıraktı
+   152.792 ms | P1 A kilidini aldı
+   152.798 ms | P1 üretti 21 -> A (2/2)
+   152.802 ms | P1 A kilidini bıraktı
+   163.256 ms | P1 bekliyor: A tamponu dolu
+   163.304 ms | C1 bekliyor: B tamponu dolu
+   203.183 ms | KİLİTLENME #4: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+   203.196 ms |   C1 -> B tamponu -> C2
+   203.201 ms |   C2 -> A tamponu -> C1
+   203.208 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+   203.216 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (160.9 ms)
+   203.224 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+   203.231 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (91.0 ms)
+   203.237 ms |   Kurtarma: C2 geri çekilecek
+   203.341 ms | C2 vazgeçti: 6 değeri atıldı
+   203.348 ms | C2 B kilidini aldı
+   203.352 ms | C2 tüketti B -> 10 (1/2)
+   203.357 ms | C2 B kilidini bıraktı
+   203.438 ms | P2 B kilidini aldı
+   203.455 ms | P2 üretti 14 -> B (2/2)
+   203.461 ms | P2 B kilidini bıraktı
+   213.946 ms | P2 bekliyor: B tamponu dolu
+   214.012 ms | C2 bekliyor: A tamponu dolu
+   253.642 ms | KİLİTLENME #5: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.6 ms)
+   253.655 ms |   C1 -> B tamponu -> C2
+   253.660 ms |   C2 -> A tamponu -> C1
+   253.667 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.4 ms)
+   253.675 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+   253.683 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.4 ms)
+   253.690 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+   253.697 ms |   Kurtarma: C1 geri çekilecek
+   253.776 ms | C1 vazgeçti: 13 değeri atıldı
+   253.783 ms | C1 A kilidini aldı
+   253.787 ms | C1 tüketti A -> 17 (1/2)
+   253.791 ms | C1 A kilidini bıraktı
+   253.826 ms | P1 A kilidini aldı
+   253.831 ms | P1 üretti 25 -> A (2/2)
+   253.835 ms | P1 A kilidini bıraktı
+   264.091 ms | P1 bekliyor: A tamponu dolu
+   264.146 ms | C1 bekliyor: B tamponu dolu
+   304.140 ms | KİLİTLENME #6: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+   304.153 ms |   C1 -> B tamponu -> C2
+   304.158 ms |   C2 -> A tamponu -> C1
+   304.164 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+   304.173 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.2 ms)
+   304.180 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+   304.188 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.2 ms)
+   304.193 ms |   Kurtarma: C2 geri çekilecek
+   304.269 ms | C2 vazgeçti: 10 değeri atıldı
+   304.278 ms | C2 B kilidini aldı
+   304.292 ms | C2 tüketti B -> 4 (1/2)
+   304.299 ms | C2 B kilidini bıraktı
+   304.314 ms | C1 B kilidini aldı
+   304.343 ms | C1 üretti 18 -> B (2/2)
+   304.350 ms | C1 B kilidini bıraktı
+   304.374 ms | C1 A kilidini aldı
+   304.381 ms | C1 tüketti A -> 21 (1/2)
+   304.387 ms | C1 A kilidini bıraktı
+   304.440 ms | P1 A kilidini aldı
+   304.454 ms | P1 üretti 29 -> A (2/2)
+   304.460 ms | P1 A kilidini bıraktı
+   314.721 ms | P1 bekliyor: A tamponu dolu
+   314.764 ms | C2 bekliyor: A tamponu dolu
+   314.772 ms | C1 bekliyor: B tamponu dolu
+   354.713 ms | KİLİTLENME #7: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+   354.725 ms |   C1 -> B tamponu -> C2
+   354.729 ms |   C2 -> A tamponu -> C1
+   354.736 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+   354.743 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (140.8 ms)
+   354.965 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+   354.972 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.2 ms)
+   354.978 ms |   Kurtarma: C1 geri çekilecek
+   355.090 ms | C1 vazgeçti: 21 değeri atıldı
+   355.101 ms | C1 A kilidini aldı
+   355.105 ms | C1 tüketti A -> 25 (1/2)
+   355.110 ms | C1 A kilidini bıraktı
+   355.132 ms | C2 A kilidini aldı
+   355.168 ms | C2 üretti 5 -> A (2/2)
+   355.173 ms | C2 A kilidini bıraktı
+   355.177 ms | C2 B kilidini aldı
+   355.181 ms | C2 tüketti B -> 14 (1/2)
+   355.185 ms | C2 B kilidini bıraktı
+   355.226 ms | P2 B kilidini aldı
+   355.232 ms | P2 üretti 18 -> B (2/2)
+   355.236 ms | P2 B kilidini bıraktı
+   365.325 ms | C1 bekliyor: B tamponu dolu
+   365.836 ms | C2 bekliyor: A tamponu dolu
+   365.883 ms | P2 bekliyor: B tamponu dolu
+   405.112 ms | KİLİTLENME #8: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.3 ms)
+   405.126 ms |   C1 -> B tamponu -> C2
+   405.131 ms |   C2 -> A tamponu -> C1
+   405.137 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.4 ms)
+   405.146 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.3 ms)
+   405.153 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.8 ms)
+   405.160 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.3 ms)
+   405.166 ms |   Kurtarma: C2 geri çekilecek
+   405.349 ms | C2 vazgeçti: 14 değeri atıldı
+   405.366 ms | C2 B kilidini aldı
+   405.372 ms | C2 tüketti B -> 18 (1/2)
+   405.376 ms | C2 B kilidini bıraktı
+   405.436 ms | P2 B kilidini aldı
+   405.452 ms | P2 üretti 22 -> B (2/2)
+   405.458 ms | P2 B kilidini bıraktı
+   416.147 ms | P2 bekliyor: B tamponu dolu
+   416.207 ms | C2 bekliyor: A tamponu dolu
+   455.569 ms | KİLİTLENME #9: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.3 ms)
+   455.582 ms |   C1 -> B tamponu -> C2
+   455.586 ms |   C2 -> A tamponu -> C1
+   455.593 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (140.9 ms)
+   455.601 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.5 ms)
+   455.608 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.3 ms)
+   455.620 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.4 ms)
+   455.625 ms |   Kurtarma: C1 geri çekilecek
+   455.700 ms | C1 vazgeçti: 25 değeri atıldı
+   455.759 ms | C1 A kilidini aldı
+   455.769 ms | C1 tüketti A -> 29 (1/2)
+   455.774 ms | C1 A kilidini bıraktı
+   455.809 ms | C2 A kilidini aldı
+   455.845 ms | C2 üretti 19 -> A (2/2)
+   455.851 ms | C2 A kilidini bıraktı
+   455.856 ms | C2 B kilidini aldı
+   455.859 ms | C2 tüketti B -> 18 (1/2)
+   455.864 ms | C2 B kilidini bıraktı
+   455.885 ms | P2 B kilidini aldı
+   455.909 ms | P2 üretti 26 -> B (2/2)
+   455.914 ms | P2 B kilidini bıraktı
+   466.121 ms | C2 bekliyor: A tamponu dolu
+   466.143 ms | C1 bekliyor: B tamponu dolu
+   466.170 ms | P2 bekliyor: B tamponu dolu
+   506.190 ms | KİLİTLENME #10: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+   506.203 ms |   C1 -> B tamponu -> C2
+   506.208 ms |   C2 -> A tamponu -> C1
+   506.215 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (191.5 ms)
+   506.224 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+   506.231 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+   506.239 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+   506.245 ms |   Kurtarma: C2 geri çekilecek
+   506.376 ms | C2 vazgeçti: 18 değeri atıldı
+   506.384 ms | C2 B kilidini aldı
+   506.388 ms | C2 tüketti B -> 22 (1/2)
+   506.392 ms | C2 B kilidini bıraktı
+   506.421 ms | C1 B kilidini aldı
+   506.461 ms | C1 üretti 30 -> B (2/2)
+   506.468 ms | C1 B kilidini bıraktı
+   506.475 ms | C1 A kilidini aldı
+   506.481 ms | C1 tüketti A -> 5 (1/2)
+   506.487 ms | C1 A kilidini bıraktı
+   506.543 ms | P1 A kilidini aldı
+   506.551 ms | P1 üretti 33 -> A (2/2)
+   506.557 ms | P1 A kilidini bıraktı
+   516.782 ms | C1 bekliyor: B tamponu dolu
+   517.189 ms | C2 bekliyor: A tamponu dolu
+   517.244 ms | P1 bekliyor: A tamponu dolu
+   556.852 ms | KİLİTLENME #11: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+   556.858 ms |   C1 -> B tamponu -> C2
+   556.860 ms |   C2 -> A tamponu -> C1
+   556.863 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.6 ms)
+   556.867 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.7 ms)
+   556.870 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+   556.873 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+   556.876 ms |   Kurtarma: C1 geri çekilecek
+   556.910 ms | C1 vazgeçti: 5 değeri atıldı
+   556.934 ms | C1 A kilidini aldı
+   556.942 ms | C1 tüketti A -> 19 (1/2)
+   556.944 ms | C1 A kilidini bıraktı
+   556.952 ms | C2 A kilidini aldı
+   556.955 ms | C2 üretti 23 -> A (2/2)
+   556.956 ms | C2 A kilidini bıraktı
+   556.958 ms | C2 B kilidini aldı
+   556.960 ms | C2 tüketti B -> 26 (1/2)
+   556.962 ms | C2 B kilidini bıraktı
+   556.970 ms | P2 B kilidini aldı
+   556.972 ms | P2 üretti 30 -> B (2/2)
+   556.974 ms | P2 B kilidini bıraktı
+   567.265 ms | P2 bekliyor: B tamponu dolu
+   567.285 ms | C2 bekliyor: A tamponu dolu
+   567.302 ms | C1 bekliyor: B tamponu dolu
+   607.325 ms | KİLİTLENME #12: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+   607.330 ms |   C1 -> B tamponu -> C2
+   607.332 ms |   C2 -> A tamponu -> C1
+   607.334 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.1 ms)
+   607.336 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+   607.338 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+   607.341 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+   607.342 ms |   Kurtarma: C2 geri çekilecek
+   607.385 ms | C2 vazgeçti: 26 değeri atıldı
+   607.407 ms | C2 B kilidini aldı
+   607.409 ms | C2 tüketti B -> 30 (1/2)
+   607.411 ms | C2 B kilidini bıraktı
+   607.423 ms | P2 B kilidini aldı
+   607.434 ms | P2 üretti 34 -> B (2/2)
+   607.437 ms | P2 B kilidini bıraktı
+   617.830 ms | C2 bekliyor: A tamponu dolu
+   617.847 ms | P2 bekliyor: B tamponu dolu
+   657.689 ms | KİLİTLENME #13: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.8 ms)
+   657.698 ms |   C1 -> B tamponu -> C2
+   657.699 ms |   C2 -> A tamponu -> C1
+   657.702 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (140.5 ms)
+   657.704 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+   657.706 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.4 ms)
+   657.709 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+   657.710 ms |   Kurtarma: C1 geri çekilecek
+   657.761 ms | C1 vazgeçti: 19 değeri atıldı
+   657.765 ms | C1 A kilidini aldı
+   657.766 ms | C1 tüketti A -> 33 (1/2)
+   657.768 ms | C1 A kilidini bıraktı
+   657.773 ms | P1 A kilidini aldı
+   657.785 ms | P1 üretti 37 -> A (2/2)
+   657.787 ms | P1 A kilidini bıraktı
+   668.068 ms | P1 bekliyor: A tamponu dolu
+   668.088 ms | C1 bekliyor: B tamponu dolu
+   708.197 ms | KİLİTLENME #14: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+   708.201 ms |   C1 -> B tamponu -> C2
+   708.203 ms |   C2 -> A tamponu -> C1
+   708.205 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+   708.207 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.4 ms)
+   708.209 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+   708.211 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.4 ms)
+   708.213 ms |   Kurtarma: C2 geri çekilecek
+   708.249 ms | C2 vazgeçti: 30 değeri atıldı
+   708.251 ms | C2 B kilidini aldı
+   708.253 ms | C2 tüketti B -> 30 (1/2)
+   708.254 ms | C2 B kilidini bıraktı
+   708.279 ms | C1 B kilidini aldı
+   708.285 ms | C1 üretti 34 -> B (2/2)
+   708.287 ms | C1 B kilidini bıraktı
+   708.291 ms | C1 A kilidini aldı
+   708.293 ms | C1 tüketti A -> 23 (1/2)
+   708.348 ms | C1 A kilidini bıraktı
+   708.361 ms | P1 A kilidini aldı
+   708.363 ms | P1 üretti 41 -> A (2/2)
+   708.364 ms | P1 A kilidini bıraktı
+   718.740 ms | P1 bekliyor: A tamponu dolu
+   718.760 ms | C1 bekliyor: B tamponu dolu
+   718.766 ms | C2 bekliyor: A tamponu dolu
+   758.633 ms | KİLİTLENME #15: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+   758.638 ms |   C1 -> B tamponu -> C2
+   758.639 ms |   C2 -> A tamponu -> C1
+   758.640 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+   758.643 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (140.8 ms)
+   758.645 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+   758.647 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+   758.649 ms |   Kurtarma: C1 geri çekilecek
+   758.703 ms | C1 vazgeçti: 23 değeri atıldı
+   758.706 ms | C1 A kilidini aldı
+   758.707 ms | C1 tüketti A -> 37 (1/2)
+   758.709 ms | C1 A kilidini bıraktı
+   758.717 ms | P1 A kilidini aldı
+   758.719 ms | P1 üretti 45 -> A (2/2)
+   758.721 ms | P1 A kilidini bıraktı
+   769.208 ms | C1 bekliyor: B tamponu dolu
+   769.223 ms | P1 bekliyor: A tamponu dolu
+   808.814 ms | KİLİTLENME #16: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.6 ms)
+   808.819 ms |   C1 -> B tamponu -> C2
+   808.821 ms |   C2 -> A tamponu -> C1
+   808.823 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.6 ms)
+   808.825 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (191.0 ms)
+   808.827 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.6 ms)
+   808.830 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.1 ms)
+   808.831 ms |   Kurtarma: C2 geri çekilecek
+   808.895 ms | C2 vazgeçti: 30 değeri atıldı
+   808.906 ms | C2 B kilidini aldı
+   808.908 ms | C2 tüketti B -> 34 (1/2)
+   808.910 ms | C2 B kilidini bıraktı
+   808.920 ms | C1 B kilidini aldı
+   808.930 ms | C1 üretti 38 -> B (2/2)
+   808.932 ms | C1 B kilidini bıraktı
+   808.935 ms | C1 A kilidini aldı
+   808.937 ms | C1 tüketti A -> 41 (1/2)
+   808.939 ms | C1 A kilidini bıraktı
+   808.948 ms | P1 A kilidini aldı
+   808.955 ms | P1 üretti 49 -> A (2/2)
+   808.957 ms | P1 A kilidini bıraktı
+   819.230 ms | C2 bekliyor: A tamponu dolu
+   819.258 ms | P1 bekliyor: A tamponu dolu
+   819.264 ms | C1 bekliyor: B tamponu dolu
+   859.155 ms | KİLİTLENME #17: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+   859.160 ms |   C1 -> B tamponu -> C2
+   859.161 ms |   C2 -> A tamponu -> C1
+   859.164 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+   859.166 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (241.3 ms)
+   859.168 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+   859.171 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+   859.173 ms |   Kurtarma: C1 geri çekilecek
+   859.241 ms | C1 vazgeçti: 41 değeri atıldı
+   859.246 ms | C1 A kilidini aldı
+   859.248 ms | C1 tüketti A -> 45 (1/2)
+   859.249 ms | C1 A kilidini bıraktı
+   859.262 ms | C2 A kilidini aldı
+   859.273 ms | C2 üretti 35 -> A (2/2)
+   859.276 ms | C2 A kilidini bıraktı
+   859.278 ms | C2 B kilidini aldı
+   859.282 ms | C2 tüketti B -> 34 (1/2)
+   859.284 ms | C2 B kilidini bıraktı
+   859.297 ms | P2 B kilidini aldı
+   859.299 ms | P2 üretti 38 -> B (2/2)
+   859.301 ms | P2 B kilidini bıraktı
+   869.510 ms | C2 bekliyor: A tamponu dolu
+   869.521 ms | P2 bekliyor: B tamponu dolu
+   869.526 ms | C1 bekliyor: B tamponu dolu
+   909.644 ms | KİLİTLENME #18: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+   909.648 ms |   C1 -> B tamponu -> C2
+   909.650 ms |   C2 -> A tamponu -> C1
+   909.652 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.4 ms)
+   909.654 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+   909.656 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+   909.704 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.2 ms)
+   909.706 ms |   Kurtarma: C2 geri çekilecek
+   909.759 ms | C2 vazgeçti: 34 değeri atıldı
+   909.765 ms | C2 B kilidini aldı
+   909.767 ms | C2 tüketti B -> 38 (1/2)
+   909.768 ms | C2 B kilidini bıraktı
+   909.779 ms | P2 B kilidini aldı
+   909.789 ms | P2 üretti 42 -> B (2/2)
+   909.792 ms | P2 B kilidini bıraktı
+   920.360 ms | P2 bekliyor: B tamponu dolu
+   920.374 ms | C2 bekliyor: A tamponu dolu
+   960.009 ms | KİLİTLENME #19: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.6 ms)
+   960.013 ms |   C1 -> B tamponu -> C2
+   960.014 ms |   C2 -> A tamponu -> C1
+   960.016 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (140.8 ms)
+   960.018 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+   960.020 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.5 ms)
+   960.022 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.6 ms)
+   960.024 ms |   Kurtarma: C1 geri çekilecek
+   960.076 ms | C1 vazgeçti: 45 değeri atıldı
+   960.082 ms | C1 A kilidini aldı
+   960.083 ms | C1 tüketti A -> 49 (1/2)
+   960.085 ms | C1 A kilidini bıraktı
+   960.095 ms | C2 A kilidini aldı
+   960.098 ms | C2 üretti 39 -> A (2/2)
+   960.100 ms | C2 A kilidini bıraktı
+   960.101 ms | C2 B kilidini aldı
+   960.102 ms | C2 tüketti B -> 38 (1/2)
+   960.104 ms | C2 B kilidini bıraktı
+   960.108 ms | P2 B kilidini aldı
+   960.110 ms | P2 üretti 46 -> B (2/2)
+   960.112 ms | P2 B kilidini bıraktı
+   970.214 ms | C1 bekliyor: B tamponu dolu
+   970.712 ms | P2 bekliyor: B tamponu dolu
+   970.727 ms | C2 bekliyor: A tamponu dolu
+  1010.401 ms | KİLİTLENME #20: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+  1010.405 ms |   C1 -> B tamponu -> C2
+  1010.406 ms |   C2 -> A tamponu -> C1
+  1010.408 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (191.1 ms)
+  1010.410 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+  1010.412 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  1010.414 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+  1010.416 ms |   Kurtarma: C2 geri çekilecek
+  1010.480 ms | C2 vazgeçti: 38 değeri atıldı
+  1010.484 ms | C2 B kilidini aldı
+  1010.486 ms | C2 tüketti B -> 42 (1/2)
+  1010.487 ms | C2 B kilidini bıraktı
+  1010.501 ms | P2 B kilidini aldı
+  1010.504 ms | P2 üretti 50 -> B (2/2)
+  1010.506 ms | P2 B kilidini bıraktı
+  1021.396 ms | P2 bekliyor: B tamponu dolu
+  1021.412 ms | C2 bekliyor: A tamponu dolu
+  1060.847 ms | KİLİTLENME #21: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.4 ms)
+  1060.851 ms |   C1 -> B tamponu -> C2
+  1060.853 ms |   C2 -> A tamponu -> C1
+  1060.855 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (241.6 ms)
+  1060.857 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.5 ms)
+  1060.860 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.6 ms)
+  1060.862 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.4 ms)
+  1060.864 ms |   Kurtarma: C1 geri çekilecek
+  1060.903 ms | C1 vazgeçti: 49 değeri atıldı
+  1060.912 ms | C1 A kilidini aldı
+  1060.930 ms | C1 tüketti A -> 35 (1/2)
+  1060.932 ms | C1 A kilidini bıraktı
+  1060.941 ms | P1 A kilidini aldı
+  1060.944 ms | P1 üretti 53 -> A (2/2)
+  1060.946 ms | P1 A kilidini bıraktı
+  1071.273 ms | P1 bekliyor: A tamponu dolu
+  1071.285 ms | C1 bekliyor: B tamponu dolu
+  1111.131 ms | KİLİTLENME #22: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.8 ms)
+  1111.136 ms |   C1 -> B tamponu -> C2
+  1111.137 ms |   C2 -> A tamponu -> C1
+  1111.139 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  1111.141 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (89.7 ms)
+  1111.144 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+  1111.146 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (89.7 ms)
+  1111.200 ms |   Kurtarma: C2 geri çekilecek
+  1111.236 ms | C2 vazgeçti: 42 değeri atıldı
+  1111.267 ms | C2 B kilidini aldı
+  1111.274 ms | C2 tüketti B -> 46 (1/2)
+  1111.277 ms | C2 B kilidini bıraktı
+  1111.284 ms | P2 B kilidini aldı
+  1111.293 ms | P2 üretti 54 -> B (2/2)
+  1111.295 ms | P2 B kilidini bıraktı
+  1121.406 ms | C2 bekliyor: A tamponu dolu
+  1121.986 ms | P2 bekliyor: B tamponu dolu
+  1161.538 ms | KİLİTLENME #23: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+  1161.543 ms |   C1 -> B tamponu -> C2
+  1161.545 ms |   C2 -> A tamponu -> C1
+  1161.546 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.3 ms)
+  1161.549 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.6 ms)
+  1161.551 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.3 ms)
+  1161.553 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+  1161.554 ms |   Kurtarma: C1 geri çekilecek
+  1161.588 ms | C1 vazgeçti: 35 değeri atıldı
+  1161.591 ms | C1 A kilidini aldı
+  1161.593 ms | C1 tüketti A -> 39 (1/2)
+  1161.594 ms | C1 A kilidini bıraktı
+  1161.602 ms | P1 A kilidini aldı
+  1161.620 ms | P1 üretti 57 -> A (2/2)
+  1161.621 ms | P1 A kilidini bıraktı
+  1172.216 ms | P1 bekliyor: A tamponu dolu
+  1172.225 ms | C1 bekliyor: B tamponu dolu
+  1211.925 ms | KİLİTLENME #24: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+  1211.929 ms |   C1 -> B tamponu -> C2
+  1211.930 ms |   C2 -> A tamponu -> C1
+  1211.932 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+  1211.935 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (89.9 ms)
+  1211.937 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+  1211.939 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.5 ms)
+  1211.941 ms |   Kurtarma: C2 geri çekilecek
+  1211.965 ms | C2 vazgeçti: 46 değeri atıldı
+  1211.997 ms | C2 B kilidini aldı
+  1212.000 ms | C2 tüketti B -> 50 (1/2)
+  1212.002 ms | C2 B kilidini bıraktı
+  1212.010 ms | C1 B kilidini aldı
+  1212.012 ms | C1 üretti 40 -> B (2/2)
+  1212.014 ms | C1 B kilidini bıraktı
+  1212.015 ms | C1 A kilidini aldı
+  1212.016 ms | C1 tüketti A -> 53 (1/2)
+  1212.018 ms | C1 A kilidini bıraktı
+  1212.027 ms | P1 A kilidini aldı
+  1212.028 ms | P1 üretti 61 -> A (2/2)
+  1212.030 ms | P1 A kilidini bıraktı
+  1222.235 ms | C1 bekliyor: B tamponu dolu
+  1222.256 ms | P1 bekliyor: A tamponu dolu
+  1222.263 ms | C2 bekliyor: A tamponu dolu
+  1262.198 ms | KİLİTLENME #25: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  1262.203 ms |   C1 -> B tamponu -> C2
+  1262.204 ms |   C2 -> A tamponu -> C1
+  1262.206 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  1262.208 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (140.2 ms)
+  1262.211 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  1262.213 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  1262.215 ms |   Kurtarma: C1 geri çekilecek
+  1262.239 ms | C1 vazgeçti: 53 değeri atıldı
+  1262.271 ms | C1 A kilidini aldı
+  1262.275 ms | C1 tüketti A -> 57 (1/2)
+  1262.276 ms | C1 A kilidini bıraktı
+  1262.295 ms | P1 A kilidini aldı
+  1262.301 ms | P1 üretti 65 -> A (2/2)
+  1262.303 ms | P1 A kilidini bıraktı
+  1272.641 ms | P1 bekliyor: A tamponu dolu
+  1272.648 ms | C1 bekliyor: B tamponu dolu
+  1312.663 ms | KİLİTLENME #26: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+  1312.668 ms |   C1 -> B tamponu -> C2
+  1312.669 ms |   C2 -> A tamponu -> C1
+  1312.671 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  1312.674 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (190.7 ms)
+  1312.676 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  1312.678 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.4 ms)
+  1312.680 ms |   Kurtarma: C2 geri çekilecek
+  1312.715 ms | C2 vazgeçti: 50 değeri atıldı
+  1312.781 ms | C2 B kilidini aldı
+  1312.783 ms | C2 tüketti B -> 54 (1/2)
+  1312.784 ms | C2 B kilidini bıraktı
+  1312.798 ms | P2 B kilidini aldı
+  1312.807 ms | P2 üretti 58 -> B (2/2)
+  1312.810 ms | P2 B kilidini bıraktı
+  1322.966 ms | P2 bekliyor: B tamponu dolu
+  1322.980 ms | C2 bekliyor: A tamponu dolu
+  1363.339 ms | KİLİTLENME #27: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.4 ms)
+  1363.343 ms |   C1 -> B tamponu -> C2
+  1363.345 ms |   C2 -> A tamponu -> C1
+  1363.347 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.7 ms)
+  1363.349 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.4 ms)
+  1363.351 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.7 ms)
+  1363.353 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.4 ms)
+  1363.355 ms |   Kurtarma: C1 geri çekilecek
+  1363.392 ms | C1 vazgeçti: 57 değeri atıldı
+  1363.410 ms | C1 A kilidini aldı
+  1363.412 ms | C1 tüketti A -> 61 (1/2)
+  1363.413 ms | C1 A kilidini bıraktı
+  1363.441 ms | C2 A kilidini aldı
+  1363.447 ms | C2 üretti 55 -> A (2/2)
+  1363.449 ms | C2 A kilidini bıraktı
+  1363.453 ms | C2 B kilidini aldı
+  1363.455 ms | C2 tüketti B -> 40 (1/2)
+  1363.457 ms | C2 B kilidini bıraktı
+  1363.470 ms | P2 B kilidini aldı
+  1363.475 ms | P2 üretti 62 -> B (2/2)
+  1363.477 ms | P2 B kilidini bıraktı
+  1373.758 ms | C2 bekliyor: A tamponu dolu
+  1373.768 ms | P2 bekliyor: B tamponu dolu
+  1373.773 ms | C1 bekliyor: B tamponu dolu
+  1413.923 ms | KİLİTLENME #28: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+  1413.928 ms |   C1 -> B tamponu -> C2
+  1413.929 ms |   C2 -> A tamponu -> C1
+  1413.932 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (141.3 ms)
+  1413.934 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  1413.936 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  1413.938 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.2 ms)
+  1413.940 ms |   Kurtarma: C2 geri çekilecek
+  1414.039 ms | C2 vazgeçti: 40 değeri atıldı
+  1414.045 ms | C2 B kilidini aldı
+  1414.047 ms | C2 tüketti B -> 58 (1/2)
+  1414.049 ms | C2 B kilidini bıraktı
+  1414.059 ms | P2 B kilidini aldı
+  1414.063 ms | C1 bekliyor: B kilidi (P2)
+  1414.076 ms | P2 üretti 66 -> B (2/2)
+  1414.079 ms | P2 B kilidini bıraktı
+  1414.090 ms | C1 bekliyor: B tamponu dolu
+  1424.571 ms | P2 bekliyor: B tamponu dolu
+  1424.587 ms | C2 bekliyor: A tamponu dolu
+  1464.497 ms | KİLİTLENME #29: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  1464.501 ms |   C1 -> B tamponu -> C2
+  1464.503 ms |   C2 -> A tamponu -> C1
+  1464.505 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (191.9 ms)
+  1464.507 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+  1464.509 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (50.4 ms)
+  1464.512 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  1464.513 ms |   Kurtarma: C1 geri çekilecek
+  1464.556 ms | C1 vazgeçti: 61 değeri atıldı
+  1464.560 ms | C1 A kilidini aldı
+  1464.562 ms | C1 tüketti A -> 65 (1/2)
+  1464.563 ms | C1 A kilidini bıraktı
+  1464.586 ms | P1 A kilidini aldı
+  1464.588 ms | P1 üretti 69 -> A (2/2)
+  1464.589 ms | P1 A kilidini bıraktı
+  1474.646 ms | C1 bekliyor: B tamponu dolu
+  1475.205 ms | P1 bekliyor: A tamponu dolu
+  1515.248 ms | KİLİTLENME #30: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.6 ms)
+  1515.253 ms |   C1 -> B tamponu -> C2
+  1515.254 ms |   C2 -> A tamponu -> C1
+  1515.255 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  1515.258 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.7 ms)
+  1515.260 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.6 ms)
+  1515.262 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.7 ms)
+  1515.263 ms |   Kurtarma: C2 geri çekilecek
+  1515.285 ms | C2 vazgeçti: 58 değeri atıldı
+  1515.431 ms | C2 B kilidini aldı
+  1515.433 ms | C2 tüketti B -> 62 (1/2)
+  1515.434 ms | C2 B kilidini bıraktı
+  1515.443 ms | C1 B kilidini aldı
+  1515.447 ms | C1 üretti 66 -> B (2/2)
+  1515.448 ms | C1 B kilidini bıraktı
+  1515.449 ms | C1 A kilidini aldı
+  1515.451 ms | C1 tüketti A -> 55 (1/2)
+  1515.453 ms | C1 A kilidini bıraktı
+  1515.458 ms | P1 A kilidini aldı
+  1515.461 ms | P1 üretti 73 -> A (2/2)
+  1515.463 ms | P1 A kilidini bıraktı
+  1525.921 ms | P1 bekliyor: A tamponu dolu
+  1525.949 ms | C2 bekliyor: A tamponu dolu
+  1525.955 ms | C1 bekliyor: B tamponu dolu
+  1565.459 ms | KİLİTLENME #31: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.5 ms)
+  1565.466 ms |   C1 -> B tamponu -> C2
+  1565.468 ms |   C2 -> A tamponu -> C1
+  1565.471 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.5 ms)
+  1565.475 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (140.9 ms)
+  1565.478 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.5 ms)
+  1565.481 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.5 ms)
+  1565.483 ms |   Kurtarma: C1 geri çekilecek
+  1565.503 ms | C1 vazgeçti: 55 değeri atıldı
+  1565.516 ms | C1 A kilidini aldı
+  1565.519 ms | C1 tüketti A -> 69 (1/2)
+  1565.522 ms | C1 A kilidini bıraktı
+  1565.533 ms | C2 A kilidini aldı
+  1565.541 ms | C2 üretti 63 -> A (2/2)
+  1565.544 ms | C2 A kilidini bıraktı
+  1565.546 ms | C2 B kilidini aldı
+  1565.549 ms | C2 tüketti B -> 66 (1/2)
+  1565.551 ms | C2 B kilidini bıraktı
+  1565.554 ms | P2 B kilidini aldı
+  1565.561 ms | P2 üretti 70 -> B (2/2)
+  1565.563 ms | P2 B kilidini bıraktı
+  1575.650 ms | C1 bekliyor: B tamponu dolu
+  1576.171 ms | P2 bekliyor: B tamponu dolu
+  1576.187 ms | C2 bekliyor: A tamponu dolu
+  1615.934 ms | KİLİTLENME #32: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+  1615.939 ms |   C1 -> B tamponu -> C2
+  1615.940 ms |   C2 -> A tamponu -> C1
+  1615.942 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.0 ms)
+  1615.944 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.8 ms)
+  1615.946 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.3 ms)
+  1615.948 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.8 ms)
+  1615.950 ms |   Kurtarma: C2 geri çekilecek
+  1616.014 ms | C2 vazgeçti: 66 değeri atıldı
+  1616.021 ms | C2 B kilidini aldı
+  1616.022 ms | C2 tüketti B -> 66 (1/2)
+  1616.024 ms | C2 B kilidini bıraktı
+  1616.052 ms | P2 B kilidini aldı
+  1616.057 ms | P2 üretti 74 -> B (2/2)
+  1616.058 ms | P2 B kilidini bıraktı
+  1626.116 ms | C2 bekliyor: A tamponu dolu
+  1626.141 ms | P2 bekliyor: B tamponu dolu
+  1666.016 ms | KİLİTLENME #33: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  1666.020 ms |   C1 -> B tamponu -> C2
+  1666.022 ms |   C2 -> A tamponu -> C1
+  1666.024 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (140.1 ms)
+  1666.027 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+  1666.029 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.4 ms)
+  1666.031 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  1666.033 ms |   Kurtarma: C1 geri çekilecek
+  1666.056 ms | C1 vazgeçti: 69 değeri atıldı
+  1666.063 ms | C1 A kilidini aldı
+  1666.067 ms | C1 tüketti A -> 73 (1/2)
+  1666.069 ms | C1 A kilidini bıraktı
+  1666.088 ms | P1 A kilidini aldı
+  1666.091 ms | P1 üretti 77 -> A (2/2)
+  1666.093 ms | P1 A kilidini bıraktı
+  1676.371 ms | P1 bekliyor: A tamponu dolu
+  1676.392 ms | C1 bekliyor: B tamponu dolu
+  1716.419 ms | KİLİTLENME #34: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+  1716.431 ms |   C1 -> B tamponu -> C2
+  1716.436 ms |   C2 -> A tamponu -> C1
+  1716.442 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+  1716.449 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.3 ms)
+  1716.457 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  1716.566 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.4 ms)
+  1716.572 ms |   Kurtarma: C2 geri çekilecek
+  1716.712 ms | C2 vazgeçti: 66 değeri atıldı
+  1716.719 ms | C2 B kilidini aldı
+  1716.723 ms | C2 tüketti B -> 70 (1/2)
+  1716.726 ms | C2 B kilidini bıraktı
+  1716.756 ms | C1 B kilidini aldı
+  1716.791 ms | C1 üretti 74 -> B (2/2)
+  1716.799 ms | C1 B kilidini bıraktı
+  1716.804 ms | C1 A kilidini aldı
+  1716.807 ms | C1 tüketti A -> 63 (1/2)
+  1716.811 ms | C1 A kilidini bıraktı
+  1716.855 ms | P1 A kilidini aldı
+  1716.869 ms | P1 üretti 81 -> A (2/2)
+  1716.874 ms | P1 A kilidini bıraktı
+  1727.282 ms | C2 bekliyor: A tamponu dolu
+  1727.366 ms | P1 bekliyor: A tamponu dolu
+  1727.411 ms | C1 bekliyor: B tamponu dolu
+  1767.344 ms | KİLİTLENME #35: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  1767.357 ms |   C1 -> B tamponu -> C2
+  1767.361 ms |   C2 -> A tamponu -> C1
+  1767.367 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  1767.375 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (141.2 ms)
+  1767.381 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  1767.388 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+  1767.394 ms |   Kurtarma: C1 geri çekilecek
+  1767.529 ms | C1 vazgeçti: 63 değeri atıldı
+  1767.536 ms | C1 A kilidini aldı
+  1767.540 ms | C1 tüketti A -> 77 (1/2)
+  1767.544 ms | C1 A kilidini bıraktı
+  1767.611 ms | P1 A kilidini aldı
+  1767.630 ms | P1 üretti 85 -> A (2/2)
+  1767.636 ms | P1 A kilidini bıraktı
+  1778.197 ms | P1 bekliyor: A tamponu dolu
+  1778.250 ms | C1 bekliyor: B tamponu dolu
+  1817.914 ms | KİLİTLENME #36: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.6 ms)
+  1817.927 ms |   C1 -> B tamponu -> C2
+  1817.931 ms |   C2 -> A tamponu -> C1
+  1817.937 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+  1817.944 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (191.8 ms)
+  1817.951 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+  1817.958 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.7 ms)
+  1817.964 ms |   Kurtarma: C2 geri çekilecek
+  1818.034 ms | C2 vazgeçti: 70 değeri atıldı
+  1818.086 ms | C2 B kilidini aldı
+  1818.097 ms | C2 tüketti B -> 74 (1/2)
+  1818.101 ms | C2 B kilidini bıraktı
+  1818.125 ms | P2 B kilidini aldı
+  1818.159 ms | P2 üretti 78 -> B (2/2)
+  1818.164 ms | P2 B kilidini bıraktı
+  1828.593 ms | P2 bekliyor: B tamponu dolu
+  1828.646 ms | C2 bekliyor: A tamponu dolu
+  1868.630 ms | KİLİTLENME #37: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+  1868.642 ms |   C1 -> B tamponu -> C2
+  1868.647 ms |   C2 -> A tamponu -> C1
+  1868.653 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.5 ms)
+  1868.661 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  1868.668 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.4 ms)
+  1868.675 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  1868.681 ms |   Kurtarma: C1 geri çekilecek
+  1868.793 ms | C1 vazgeçti: 77 değeri atıldı
+  1868.808 ms | C1 A kilidini aldı
+  1868.813 ms | C1 tüketti A -> 81 (1/2)
+  1868.817 ms | C1 A kilidini bıraktı
+  1868.880 ms | P1 A kilidini aldı
+  1868.907 ms | P1 üretti 89 -> A (2/2)
+  1868.912 ms | P1 A kilidini bıraktı
+  1879.175 ms | P1 bekliyor: A tamponu dolu
+  1879.219 ms | C1 bekliyor: B tamponu dolu
+  1919.406 ms | KİLİTLENME #38: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.2 ms)
+  1919.418 ms |   C1 -> B tamponu -> C2
+  1919.423 ms |   C2 -> A tamponu -> C1
+  1919.429 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.3 ms)
+  1919.436 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.8 ms)
+  1919.443 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  1919.449 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.8 ms)
+  1919.556 ms |   Kurtarma: C2 geri çekilecek
+  1919.632 ms | C2 vazgeçti: 74 değeri atıldı
+  1919.690 ms | C2 B kilidini aldı
+  1919.699 ms | C2 tüketti B -> 74 (1/2)
+  1919.703 ms | C2 B kilidini bıraktı
+  1919.759 ms | P2 B kilidini aldı
+  1919.783 ms | P2 üretti 82 -> B (2/2)
+  1919.788 ms | P2 B kilidini bıraktı
+  1930.037 ms | P2 bekliyor: B tamponu dolu
+  1930.081 ms | C2 bekliyor: A tamponu dolu
+  1970.041 ms | KİLİTLENME #39: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  1970.054 ms |   C1 -> B tamponu -> C2
+  1970.058 ms |   C2 -> A tamponu -> C1
+  1970.064 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.9 ms)
+  1970.072 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  1970.079 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.9 ms)
+  1970.085 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  1970.091 ms |   Kurtarma: C1 geri çekilecek
+  1970.162 ms | C1 vazgeçti: 81 değeri atıldı
+  1970.219 ms | C1 A kilidini aldı
+  1970.229 ms | C1 tüketti A -> 85 (1/2)
+  1970.233 ms | C1 A kilidini bıraktı
+  1970.254 ms | P1 A kilidini aldı
+  1970.263 ms | P1 üretti 93 -> A (2/2)
+  1970.267 ms | P1 A kilidini bıraktı
+  1980.641 ms | P1 bekliyor: A tamponu dolu
+  1980.680 ms | C1 bekliyor: B tamponu dolu
+  2020.799 ms | KİLİTLENME #40: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+  2020.812 ms |   C1 -> B tamponu -> C2
+  2020.817 ms |   C2 -> A tamponu -> C1
+  2020.823 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.2 ms)
+  2020.831 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.8 ms)
+  2020.838 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  2020.845 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.8 ms)
+  2020.851 ms |   Kurtarma: C2 geri çekilecek
+  2020.961 ms | C2 vazgeçti: 74 değeri atıldı
+  2020.968 ms | C2 B kilidini aldı
+  2020.972 ms | C2 tüketti B -> 78 (1/2)
+  2020.977 ms | C2 B kilidini bıraktı
+  2021.003 ms | P2 B kilidini aldı
+  2021.008 ms | P2 üretti 86 -> B (2/2)
+  2021.012 ms | P2 B kilidini bıraktı
+  2031.406 ms | P2 bekliyor: B tamponu dolu
+  2031.464 ms | C2 bekliyor: A tamponu dolu
+  2071.330 ms | KİLİTLENME #41: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  2071.342 ms |   C1 -> B tamponu -> C2
+  2071.347 ms |   C2 -> A tamponu -> C1
+  2071.353 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.7 ms)
+  2071.360 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  2071.367 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.7 ms)
+  2071.374 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  2071.380 ms |   Kurtarma: C1 geri çekilecek
+  2071.499 ms | C1 vazgeçti: 85 değeri atıldı
+  2071.506 ms | C1 A kilidini aldı
+  2071.510 ms | C1 tüketti A -> 89 (1/2)
+  2071.514 ms | C1 A kilidini bıraktı
+  2071.529 ms | C2 A kilidini aldı
+  2071.562 ms | C2 üretti 79 -> A (2/2)
+  2071.567 ms | C2 A kilidini bıraktı
+  2071.572 ms | C2 B kilidini aldı
+  2071.575 ms | C2 tüketti B -> 82 (1/2)
+  2071.579 ms | C2 B kilidini bıraktı
+  2071.588 ms | P2 B kilidini aldı
+  2071.604 ms | P2 üretti 90 -> B (2/2)
+  2071.608 ms | P2 B kilidini bıraktı
+  2082.162 ms | C2 bekliyor: A tamponu dolu
+  2082.212 ms | C1 bekliyor: B tamponu dolu
+  2082.230 ms | P2 bekliyor: B tamponu dolu
+  2121.512 ms | KİLİTLENME #42: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.3 ms)
+  2121.525 ms |   C1 -> B tamponu -> C2
+  2121.529 ms |   C2 -> A tamponu -> C1
+  2121.535 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (140.9 ms)
+  2121.543 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.3 ms)
+  2121.549 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.3 ms)
+  2121.556 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.4 ms)
+  2121.562 ms |   Kurtarma: C2 geri çekilecek
+  2121.724 ms | C2 vazgeçti: 82 değeri atıldı
+  2121.782 ms | C2 B kilidini aldı
+  2121.789 ms | C2 tüketti B -> 86 (1/2)
+  2121.793 ms | C2 B kilidini bıraktı
+  2121.822 ms | P2 B kilidini aldı
+  2121.864 ms | P2 üretti 94 -> B (2/2)
+  2121.870 ms | P2 B kilidini bıraktı
+  2132.409 ms | P2 bekliyor: B tamponu dolu
+  2132.467 ms | C2 bekliyor: A tamponu dolu
+  2172.164 ms | KİLİTLENME #43: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+  2172.186 ms |   C1 -> B tamponu -> C2
+  2172.195 ms |   C2 -> A tamponu -> C1
+  2172.206 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (191.6 ms)
+  2172.220 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.8 ms)
+  2172.228 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.0 ms)
+  2172.236 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.8 ms)
+  2172.243 ms |   Kurtarma: C1 geri çekilecek
+  2172.277 ms | C1 vazgeçti: 89 değeri atıldı
+  2172.316 ms | C1 A kilidini aldı
+  2172.324 ms | C1 tüketti A -> 93 (1/2)
+  2172.332 ms | C1 A kilidini bıraktı
+  2172.345 ms | P1 A kilidini aldı
+  2172.369 ms | P1 üretti 97 -> A (2/2)
+  2172.375 ms | P1 A kilidini bıraktı
+  2182.669 ms | C1 bekliyor: B tamponu dolu
+  2182.703 ms | P1 bekliyor: A tamponu dolu
+  2222.441 ms | KİLİTLENME #44: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.8 ms)
+  2222.446 ms |   C1 -> B tamponu -> C2
+  2222.447 ms |   C2 -> A tamponu -> C1
+  2222.449 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+  2222.452 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.0 ms)
+  2222.454 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.8 ms)
+  2222.456 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.0 ms)
+  2222.458 ms |   Kurtarma: C2 geri çekilecek
+  2222.506 ms | C2 vazgeçti: 86 değeri atıldı
+  2222.517 ms | C2 B kilidini aldı
+  2222.521 ms | C2 tüketti B -> 90 (1/2)
+  2222.523 ms | C2 B kilidini bıraktı
+  2222.537 ms | C1 B kilidini aldı
+  2222.546 ms | C1 üretti 94 -> B (2/2)
+  2222.549 ms | C1 B kilidini bıraktı
+  2222.555 ms | C1 A kilidini aldı
+  2222.557 ms | C1 tüketti A -> 79 (1/2)
+  2222.560 ms | C1 A kilidini bıraktı
+  2222.569 ms | P1 A kilidini aldı
+  2222.576 ms | P1 üretti 101 -> A (2/2)
+  2222.578 ms | P1 A kilidini bıraktı
+  2232.644 ms | C2 bekliyor: A tamponu dolu
+  2232.672 ms | P1 bekliyor: A tamponu dolu
+  2232.682 ms | C1 bekliyor: B tamponu dolu
+  2273.039 ms | KİLİTLENME #45: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.3 ms)
+  2273.044 ms |   C1 -> B tamponu -> C2
+  2273.046 ms |   C2 -> A tamponu -> C1
+  2273.049 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.4 ms)
+  2273.052 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (140.6 ms)
+  2273.055 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.4 ms)
+  2273.058 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.4 ms)
+  2273.061 ms |   Kurtarma: C1 geri çekilecek
+  2273.127 ms | C1 vazgeçti: 79 değeri atıldı
+  2273.133 ms | C1 A kilidini aldı
+  2273.135 ms | C1 tüketti A -> 97 (1/2)
+  2273.138 ms | C1 A kilidini bıraktı
+  2273.145 ms | C2 A kilidini aldı
+  2273.150 ms | C2 üretti 91 -> A (2/2)
+  2273.152 ms | C2 A kilidini bıraktı
+  2273.156 ms | C2 B kilidini aldı
+  2273.157 ms | C2 tüketti B -> 94 (1/2)
+  2273.159 ms | C2 B kilidini bıraktı
+  2273.172 ms | P2 B kilidini aldı
+  2273.175 ms | P2 üretti 98 -> B (2/2)
+  2273.177 ms | P2 B kilidini bıraktı
+  2283.677 ms | C1 bekliyor: B tamponu dolu
+  2283.701 ms | P2 bekliyor: B tamponu dolu
+  2283.710 ms | C2 bekliyor: A tamponu dolu
+  2323.832 ms | KİLİTLENME #46: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+  2323.840 ms |   C1 -> B tamponu -> C2
+  2323.843 ms |   C2 -> A tamponu -> C1
+  2323.846 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (91.2 ms)
+  2323.851 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  2323.918 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  2323.923 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.2 ms)
+  2323.926 ms |   Kurtarma: C2 geri çekilecek
+  2324.003 ms | C2 vazgeçti: 94 değeri atıldı
+  2324.010 ms | C2 B kilidini aldı
+  2324.013 ms | C2 tüketti B -> 94 (1/2)
+  2324.015 ms | C2 B kilidini bıraktı
+  2324.044 ms | C1 B kilidini aldı
+  2324.048 ms | C1 üretti 98 -> B (2/2)
+  2324.051 ms | C1 B kilidini bıraktı
+  2324.055 ms | C1 A kilidini aldı
+  2324.057 ms | C1 tüketti A -> 101 (1/2)
+  2324.060 ms | C1 A kilidini bıraktı
+  2324.068 ms | P1 A kilidini aldı
+  2324.071 ms | P1 üretti 105 -> A (2/2)
+  2324.073 ms | P1 A kilidini bıraktı
+  2334.705 ms | P1 bekliyor: A tamponu dolu
+  2334.747 ms | C1 bekliyor: B tamponu dolu
+  2334.759 ms | C2 bekliyor: A tamponu dolu
+  2374.310 ms | KİLİTLENME #47: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.5 ms)
+  2374.322 ms |   C1 -> B tamponu -> C2
+  2374.327 ms |   C2 -> A tamponu -> C1
+  2374.333 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.6 ms)
+  2374.341 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.6 ms)
+  2374.348 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.6 ms)
+  2374.354 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.6 ms)
+  2374.360 ms |   Kurtarma: C1 geri çekilecek
+  2374.479 ms | C1 vazgeçti: 101 değeri atıldı
+  2374.511 ms | C1 A kilidini aldı
+  2374.516 ms | C1 tüketti A -> 91 (1/2)
+  2374.520 ms | C1 A kilidini bıraktı
+  2374.566 ms | C2 A kilidini aldı
+  2374.576 ms | C2 üretti 95 -> A (2/2)
+  2374.581 ms | C2 A kilidini bıraktı
+  2374.587 ms | C2 B kilidini aldı
+  2374.591 ms | C2 tüketti B -> 98 (1/2)
+  2374.595 ms | C2 B kilidini bıraktı
+  2374.608 ms | P2 B kilidini aldı
+  2374.613 ms | P2 üretti 102 -> B (2/2)
+  2374.617 ms | P2 B kilidini bıraktı
+  2384.648 ms | C1 bekliyor: B tamponu dolu
+  2385.325 ms | C2 bekliyor: A tamponu dolu
+  2385.400 ms | P2 bekliyor: B tamponu dolu
+  2424.711 ms | KİLİTLENME #48: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.4 ms)
+  2424.724 ms |   C1 -> B tamponu -> C2
+  2424.729 ms |   C2 -> A tamponu -> C1
+  2424.735 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.0 ms)
+  2424.744 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.3 ms)
+  2424.751 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  2424.758 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.4 ms)
+  2424.764 ms |   Kurtarma: C2 geri çekilecek
+  2424.909 ms | C2 vazgeçti: 98 değeri atıldı
+  2424.925 ms | C2 B kilidini aldı
+  2424.935 ms | C2 tüketti B -> 98 (1/2)
+  2424.940 ms | C2 B kilidini bıraktı
+  2425.013 ms | P2 B kilidini aldı
+  2425.048 ms | P2 üretti 106 -> B (2/2)
+  2425.058 ms | P2 B kilidini bıraktı
+  2435.284 ms | C2 bekliyor: A tamponu dolu
+  2435.314 ms | P2 bekliyor: B tamponu dolu
+  2475.226 ms | KİLİTLENME #49: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  2475.234 ms |   C1 -> B tamponu -> C2
+  2475.237 ms |   C2 -> A tamponu -> C1
+  2475.240 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (140.5 ms)
+  2475.243 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+  2475.247 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.6 ms)
+  2475.250 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  2475.253 ms |   Kurtarma: C1 geri çekilecek
+  2475.327 ms | C1 vazgeçti: 91 değeri atıldı
+  2475.339 ms | C1 A kilidini aldı
+  2475.341 ms | C1 tüketti A -> 105 (1/2)
+  2475.343 ms | C1 A kilidini bıraktı
+  2475.352 ms | P1 A kilidini aldı
+  2475.357 ms | P1 üretti 109 -> A (2/2)
+  2475.360 ms | P1 A kilidini bıraktı
+  2485.555 ms | P1 bekliyor: A tamponu dolu
+  2485.588 ms | C1 bekliyor: B tamponu dolu
+  2525.597 ms | KİLİTLENME #50: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+  2525.610 ms |   C1 -> B tamponu -> C2
+  2525.714 ms |   C2 -> A tamponu -> C1
+  2525.722 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.2 ms)
+  2525.729 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.4 ms)
+  2525.736 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  2525.743 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.5 ms)
+  2525.748 ms |   Kurtarma: C2 geri çekilecek
+  2525.868 ms | C2 vazgeçti: 98 değeri atıldı
+  2525.875 ms | C2 B kilidini aldı
+  2525.879 ms | C2 tüketti B -> 102 (1/2)
+  2525.883 ms | C2 B kilidini bıraktı
+  2525.913 ms | C1 B kilidini aldı
+  2525.949 ms | C1 üretti 106 -> B (2/2)
+  2525.957 ms | C1 B kilidini bıraktı
+  2525.963 ms | C1 A kilidini aldı
+  2525.974 ms | C1 tüketti A -> 95 (1/2)
+  2525.978 ms | C1 A kilidini bıraktı
+  2526.017 ms | P1 A kilidini aldı
+  2526.023 ms | P1 üretti 113 -> A (2/2)
+  2526.028 ms | P1 A kilidini bıraktı
+  2536.728 ms | C2 bekliyor: A tamponu dolu
+  2536.783 ms | P1 bekliyor: A tamponu dolu
+  2536.802 ms | C1 bekliyor: B tamponu dolu
+  2576.314 ms | KİLİTLENME #51: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.5 ms)
+  2576.327 ms |   C1 -> B tamponu -> C2
+  2576.332 ms |   C2 -> A tamponu -> C1
+  2576.338 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.6 ms)
+  2576.345 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (141.0 ms)
+  2576.352 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.5 ms)
+  2576.359 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.6 ms)
+  2576.364 ms |   Kurtarma: C1 geri çekilecek
+  2576.438 ms | C1 vazgeçti: 95 değeri atıldı
+  2576.445 ms | C1 A kilidini aldı
+  2576.448 ms | C1 tüketti A -> 109 (1/2)
+  2576.452 ms | C1 A kilidini bıraktı
+  2576.467 ms | P1 A kilidini aldı
+  2576.471 ms | P1 üretti 117 -> A (2/2)
+  2576.475 ms | P1 A kilidini bıraktı
+  2587.017 ms | P1 bekliyor: A tamponu dolu
+  2587.067 ms | C1 bekliyor: B tamponu dolu
+  2627.002 ms | KİLİTLENME #52: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  2627.015 ms |   C1 -> B tamponu -> C2
+  2627.020 ms |   C2 -> A tamponu -> C1
+  2627.027 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  2627.035 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (191.7 ms)
+  2627.043 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  2627.050 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.3 ms)
+  2627.056 ms |   Kurtarma: C2 geri çekilecek
+  2627.118 ms | C2 vazgeçti: 102 değeri atıldı
+  2627.180 ms | C2 B kilidini aldı
+  2627.214 ms | C2 tüketti B -> 106 (1/2)
+  2627.220 ms | C2 B kilidini bıraktı
+  2627.273 ms | P2 B kilidini aldı
+  2627.281 ms | P2 üretti 110 -> B (2/2)
+  2627.289 ms | P2 B kilidini bıraktı
+  2637.633 ms | P2 bekliyor: B tamponu dolu
+  2637.689 ms | C2 bekliyor: A tamponu dolu
+  2677.685 ms | KİLİTLENME #53: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+  2677.701 ms |   C1 -> B tamponu -> C2
+  2677.706 ms |   C2 -> A tamponu -> C1
+  2677.713 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.7 ms)
+  2677.721 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  2677.729 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.7 ms)
+  2677.736 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  2677.742 ms |   Kurtarma: C1 geri çekilecek
+  2677.839 ms | C1 vazgeçti: 109 değeri atıldı
+  2677.870 ms | C1 A kilidini aldı
+  2677.877 ms | C1 tüketti A -> 113 (1/2)
+  2677.884 ms | C1 A kilidini bıraktı
+  2677.914 ms | C2 A kilidini aldı
+  2677.940 ms | C2 üretti 107 -> A (2/2)
+  2677.946 ms | C2 A kilidini bıraktı
+  2677.951 ms | C2 B kilidini aldı
+  2677.955 ms | C2 tüketti B -> 106 (1/2)
+  2677.960 ms | C2 B kilidini bıraktı
+  2677.988 ms | P2 B kilidini aldı
+  2677.998 ms | P2 üretti 114 -> B (2/2)
+  2678.003 ms | P2 B kilidini bıraktı
+  2688.550 ms | C1 bekliyor: B tamponu dolu
+  2688.593 ms | C2 bekliyor: A tamponu dolu
+  2688.719 ms | P2 bekliyor: B tamponu dolu
+  2727.947 ms | KİLİTLENME #54: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.3 ms)
+  2727.960 ms |   C1 -> B tamponu -> C2
+  2727.965 ms |   C2 -> A tamponu -> C1
+  2727.972 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (141.0 ms)
+  2727.980 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.3 ms)
+  2727.988 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.4 ms)
+  2727.995 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.4 ms)
+  2728.001 ms |   Kurtarma: C2 geri çekilecek
+  2728.175 ms | C2 vazgeçti: 106 değeri atıldı
+  2728.193 ms | C2 B kilidini aldı
+  2728.199 ms | C2 tüketti B -> 110 (1/2)
+  2728.206 ms | C2 B kilidini bıraktı
+  2728.249 ms | C1 B kilidini aldı
+  2728.256 ms | C1 üretti 114 -> B (2/2)
+  2728.263 ms | C1 B kilidini bıraktı
+  2728.268 ms | C1 A kilidini aldı
+  2728.350 ms | C1 tüketti A -> 117 (1/2)
+  2728.356 ms | C1 A kilidini bıraktı
+  2728.388 ms | P1 A kilidini aldı
+  2728.396 ms | P1 üretti 121 -> A (2/2)
+  2728.403 ms | P1 A kilidini bıraktı
+  2738.613 ms | P1 bekliyor: A tamponu dolu
+  2738.666 ms | C2 bekliyor: A tamponu dolu
+  2738.722 ms | C1 bekliyor: B tamponu dolu
+  2778.354 ms | KİLİTLENME #55: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.6 ms)
+  2778.367 ms |   C1 -> B tamponu -> C2
+  2778.371 ms |   C2 -> A tamponu -> C1
+  2778.377 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.8 ms)
+  2778.384 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (89.7 ms)
+  2778.391 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+  2778.397 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+  2778.403 ms |   Kurtarma: C1 geri çekilecek
+  2778.571 ms | C1 vazgeçti: 117 değeri atıldı
+  2778.605 ms | C1 A kilidini aldı
+  2778.613 ms | C1 tüketti A -> 107 (1/2)
+  2778.620 ms | C1 A kilidini bıraktı
+  2778.673 ms | C2 A kilidini aldı
+  2778.694 ms | C2 üretti 111 -> A (2/2)
+  2778.702 ms | C2 A kilidini bıraktı
+  2778.714 ms | C2 B kilidini aldı
+  2778.718 ms | C2 tüketti B -> 114 (1/2)
+  2778.722 ms | C2 B kilidini bıraktı
+  2778.756 ms | P2 B kilidini aldı
+  2778.770 ms | P2 üretti 118 -> B (2/2)
+  2778.775 ms | P2 B kilidini bıraktı
+  2788.807 ms | C1 bekliyor: B tamponu dolu
+  2789.410 ms | C2 bekliyor: A tamponu dolu
+  2789.485 ms | P2 bekliyor: B tamponu dolu
+  2828.830 ms | KİLİTLENME #56: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.4 ms)
+  2828.843 ms |   C1 -> B tamponu -> C2
+  2828.848 ms |   C2 -> A tamponu -> C1
+  2828.855 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.2 ms)
+  2828.863 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.4 ms)
+  2828.870 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  2828.878 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.5 ms)
+  2828.884 ms |   Kurtarma: C2 geri çekilecek
+  2829.037 ms | C2 vazgeçti: 114 değeri atıldı
+  2829.053 ms | C2 B kilidini aldı
+  2829.057 ms | C2 tüketti B -> 114 (1/2)
+  2829.062 ms | C2 B kilidini bıraktı
+  2829.113 ms | C1 B kilidini aldı
+  2829.139 ms | C1 üretti 108 -> B (2/2)
+  2829.145 ms | C1 B kilidini bıraktı
+  2829.150 ms | C1 A kilidini aldı
+  2829.153 ms | C1 tüketti A -> 121 (1/2)
+  2829.158 ms | C1 A kilidini bıraktı
+  2829.197 ms | P1 A kilidini aldı
+  2829.207 ms | P1 üretti 125 -> A (2/2)
+  2829.211 ms | P1 A kilidini bıraktı
+  2839.842 ms | C2 bekliyor: A tamponu dolu
+  2839.901 ms | P1 bekliyor: A tamponu dolu
+  2839.920 ms | C1 bekliyor: B tamponu dolu
+  2879.062 ms | KİLİTLENME #57: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.1 ms)
+  2879.079 ms |   C1 -> B tamponu -> C2
+  2879.085 ms |   C2 -> A tamponu -> C1
+  2879.094 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.2 ms)
+  2879.104 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (89.6 ms)
+  2879.114 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.2 ms)
+  2879.247 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.4 ms)
+  2879.256 ms |   Kurtarma: C1 geri çekilecek
+  2879.391 ms | C1 vazgeçti: 121 değeri atıldı
+  2879.402 ms | C1 A kilidini aldı
+  2879.408 ms | C1 tüketti A -> 111 (1/2)
+  2879.414 ms | C1 A kilidini bıraktı
+  2879.441 ms | P1 A kilidini aldı
+  2879.468 ms | P1 üretti 129 -> A (2/2)
+  2879.474 ms | P1 A kilidini bıraktı
+  2889.629 ms | P1 bekliyor: A tamponu dolu
+  2889.690 ms | C1 bekliyor: B tamponu dolu
+  2929.885 ms | KİLİTLENME #58: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.2 ms)
+  2929.897 ms |   C1 -> B tamponu -> C2
+  2929.901 ms |   C2 -> A tamponu -> C1
+  2929.908 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.3 ms)
+  2929.915 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (140.4 ms)
+  2929.923 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  2929.929 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.1 ms)
+  2929.935 ms |   Kurtarma: C2 geri çekilecek
+  2930.055 ms | C2 vazgeçti: 114 değeri atıldı
+  2930.071 ms | C2 B kilidini aldı
+  2930.081 ms | C2 tüketti B -> 118 (1/2)
+  2930.085 ms | C2 B kilidini bıraktı
+  2930.110 ms | P2 B kilidini aldı
+  2930.127 ms | P2 üretti 122 -> B (2/2)
+  2930.134 ms | P2 B kilidini bıraktı
+  2940.509 ms | P2 bekliyor: B tamponu dolu
+  2940.537 ms | C2 bekliyor: A tamponu dolu
+  2980.481 ms | KİLİTLENME #59: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  2980.486 ms |   C1 -> B tamponu -> C2
+  2980.487 ms |   C2 -> A tamponu -> C1
+  2980.489 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.9 ms)
+  2980.491 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  2980.493 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.8 ms)
+  2980.495 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  2980.497 ms |   Kurtarma: C1 geri çekilecek
+  2980.552 ms | C1 vazgeçti: 111 değeri atıldı
+  2980.554 ms | C1 A kilidini aldı
+  2980.556 ms | C1 tüketti A -> 125 (1/2)
+  2980.557 ms | C1 A kilidini bıraktı
+  2980.564 ms | C2 A kilidini aldı
+  2980.566 ms | C2 üretti 119 -> A (2/2)
+  2980.568 ms | C2 A kilidini bıraktı
+  2980.569 ms | C2 B kilidini aldı
+  2980.570 ms | C2 tüketti B -> 108 (1/2)
+  2980.572 ms | C2 B kilidini bıraktı
+  2980.575 ms | P2 B kilidini aldı
+  2980.577 ms | P2 üretti 126 -> B (2/2)
+  2980.578 ms | P2 B kilidini bıraktı
+  2990.735 ms | C2 bekliyor: A tamponu dolu
+  2990.757 ms | P2 bekliyor: B tamponu dolu
+  2990.776 ms | C1 bekliyor: B tamponu dolu
+  3031.131 ms | KİLİTLENME #60: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.3 ms)
+  3031.136 ms |   C1 -> B tamponu -> C2
+  3031.137 ms |   C2 -> A tamponu -> C1
+  3031.139 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (141.5 ms)
+  3031.142 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.4 ms)
+  3031.144 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.4 ms)
+  3031.146 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.4 ms)
+  3031.148 ms |   Kurtarma: C2 geri çekilecek
+  3031.203 ms | C2 vazgeçti: 108 değeri atıldı
+  3031.205 ms | C2 B kilidini aldı
+  3031.206 ms | C2 tüketti B -> 122 (1/2)
+  3031.208 ms | C2 B kilidini bıraktı
+  3031.225 ms | P2 B kilidini aldı
+  3031.228 ms | P2 üretti 130 -> B (2/2)
+  3031.230 ms | P2 B kilidini bıraktı
+  3041.384 ms | P2 bekliyor: B tamponu dolu
+  3041.455 ms | C2 bekliyor: A tamponu dolu
+  3081.851 ms | KİLİTLENME #61: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.4 ms)
+  3081.857 ms |   C1 -> B tamponu -> C2
+  3081.859 ms |   C2 -> A tamponu -> C1
+  3081.861 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (192.2 ms)
+  3081.864 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.5 ms)
+  3081.866 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (91.1 ms)
+  3081.869 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.4 ms)
+  3081.978 ms |   Kurtarma: C1 geri çekilecek
+  3082.039 ms | C1 vazgeçti: 125 değeri atıldı
+  3082.043 ms | C1 A kilidini aldı
+  3082.045 ms | C1 tüketti A -> 129 (1/2)
+  3082.046 ms | C1 A kilidini bıraktı
+  3082.055 ms | C2 A kilidini aldı
+  3082.065 ms | C2 üretti 123 -> A (2/2)
+  3082.067 ms | C2 A kilidini bıraktı
+  3082.068 ms | C2 B kilidini aldı
+  3082.070 ms | C2 tüketti B -> 126 (1/2)
+  3082.071 ms | C2 B kilidini bıraktı
+  3082.085 ms | P2 B kilidini aldı
+  3082.087 ms | P2 üretti 134 -> B (2/2)
+  3082.088 ms | P2 B kilidini bıraktı
+  3092.521 ms | P2 bekliyor: B tamponu dolu
+  3092.545 ms | C2 bekliyor: A tamponu dolu
+  3092.564 ms | C1 bekliyor: B tamponu dolu
+  3132.240 ms | KİLİTLENME #62: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+  3132.245 ms |   C1 -> B tamponu -> C2
+  3132.246 ms |   C2 -> A tamponu -> C1
+  3132.248 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (242.6 ms)
+  3132.251 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+  3132.253 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+  3132.255 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+  3132.257 ms |   Kurtarma: C2 geri çekilecek
+  3132.316 ms | C2 vazgeçti: 126 değeri atıldı
+  3132.325 ms | C2 B kilidini aldı
+  3132.327 ms | C2 tüketti B -> 130 (1/2)
+  3132.330 ms | C2 B kilidini bıraktı
+  3132.342 ms | P2 B kilidini aldı
+  3132.351 ms | P2 üretti 138 -> B (2/2)
+  3132.354 ms | P2 B kilidini bıraktı
+  3142.606 ms | P2 bekliyor: B tamponu dolu
+  3142.619 ms | C2 bekliyor: A tamponu dolu
+  3182.690 ms | KİLİTLENME #63: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+  3182.696 ms |   C1 -> B tamponu -> C2
+  3182.697 ms |   C2 -> A tamponu -> C1
+  3182.700 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (293.1 ms)
+  3182.702 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  3182.704 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.1 ms)
+  3182.706 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+  3182.708 ms |   Kurtarma: C1 geri çekilecek
+  3182.780 ms | C1 vazgeçti: 129 değeri atıldı
+  3182.787 ms | C1 A kilidini aldı
+  3182.790 ms | C1 tüketti A -> 119 (1/2)
+  3182.792 ms | C1 A kilidini bıraktı
+  3182.814 ms | C2 A kilidini aldı
+  3182.821 ms | P1 bekliyor: A kilidi (C2)
+  3182.842 ms | C2 üretti 131 -> A (2/2)
+  3182.845 ms | C2 A kilidini bıraktı
+  3182.850 ms | C2 B kilidini aldı
+  3182.852 ms | C2 tüketti B -> 134 (1/2)
+  3182.854 ms | C2 B kilidini bıraktı
+  3182.859 ms | P2 B kilidini aldı
+  3182.869 ms | P2 üretti 142 -> B (2/2)
+  3182.872 ms | P2 B kilidini bıraktı
+  3182.876 ms | P1 bekliyor: A tamponu dolu
+  3193.289 ms | C1 bekliyor: B tamponu dolu
+  3193.309 ms | P2 bekliyor: B tamponu dolu
+  3193.316 ms | C2 bekliyor: A tamponu dolu
+  3233.205 ms | KİLİTLENME #64: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  3233.209 ms |   C1 -> B tamponu -> C2
+  3233.211 ms |   C2 -> A tamponu -> C1
+  3233.213 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (50.3 ms)
+  3233.215 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+  3233.217 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+  3233.220 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  3233.221 ms |   Kurtarma: C2 geri çekilecek
+  3233.280 ms | C2 vazgeçti: 134 değeri atıldı
+  3233.284 ms | C2 B kilidini aldı
+  3233.286 ms | C2 tüketti B -> 138 (1/2)
+  3233.289 ms | C2 B kilidini bıraktı
+  3233.302 ms | P2 B kilidini aldı
+  3233.304 ms | P2 üretti 146 -> B (2/2)
+  3233.306 ms | P2 B kilidini bıraktı
+  3243.798 ms | P2 bekliyor: B tamponu dolu
+  3243.813 ms | C2 bekliyor: A tamponu dolu
+  3283.539 ms | KİLİTLENME #65: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+  3283.544 ms |   C1 -> B tamponu -> C2
+  3283.589 ms |   C2 -> A tamponu -> C1
+  3283.591 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (100.7 ms)
+  3283.594 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.8 ms)
+  3283.596 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.3 ms)
+  3283.598 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.8 ms)
+  3283.600 ms |   Kurtarma: C1 geri çekilecek
+  3283.653 ms | C1 vazgeçti: 119 değeri atıldı
+  3283.657 ms | C1 A kilidini aldı
+  3283.658 ms | C1 tüketti A -> 123 (1/2)
+  3283.660 ms | C1 A kilidini bıraktı
+  3283.670 ms | C2 A kilidini aldı
+  3283.672 ms | C2 üretti 139 -> A (2/2)
+  3283.674 ms | C2 A kilidini bıraktı
+  3283.675 ms | C2 B kilidini aldı
+  3283.676 ms | C2 tüketti B -> 142 (1/2)
+  3283.678 ms | C2 B kilidini bıraktı
+  3283.681 ms | P2 B kilidini aldı
+  3283.684 ms | P2 üretti 150 -> B (2/2)
+  3283.685 ms | P2 B kilidini bıraktı
+  3294.194 ms | C1 bekliyor: B tamponu dolu
+  3294.205 ms | C2 bekliyor: A tamponu dolu
+  3294.240 ms | P2 bekliyor: B tamponu dolu
+  3333.802 ms | KİLİTLENME #66: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.6 ms)
+  3333.807 ms |   C1 -> B tamponu -> C2
+  3333.809 ms |   C2 -> A tamponu -> C1
+  3333.811 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (150.9 ms)
+  3333.813 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.6 ms)
+  3333.816 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.6 ms)
+  3333.818 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.6 ms)
+  3333.820 ms |   Kurtarma: C2 geri çekilecek
+  3333.886 ms | C2 vazgeçti: 142 değeri atıldı
+  3333.890 ms | C2 B kilidini aldı
+  3333.891 ms | C2 tüketti B -> 146 (1/2)
+  3333.892 ms | C2 B kilidini bıraktı
+  3333.906 ms | C1 B kilidini aldı
+  3333.909 ms | C1 üretti 124 -> B (2/2)
+  3333.911 ms | C1 B kilidini bıraktı
+  3333.912 ms | C1 A kilidini aldı
+  3333.913 ms | C1 tüketti A -> 131 (1/2)
+  3333.914 ms | C1 A kilidini bıraktı
+  3333.930 ms | P1 A kilidini aldı
+  3333.951 ms | P1 üretti 133 -> A (2/2)
+  3333.953 ms | P1 A kilidini bıraktı
+  3344.149 ms | P1 bekliyor: A tamponu dolu
+  3344.186 ms | C2 bekliyor: A tamponu dolu
+  3344.198 ms | C1 bekliyor: B tamponu dolu
+  3384.429 ms | KİLİTLENME #67: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.2 ms)
+  3384.433 ms |   C1 -> B tamponu -> C2
+  3384.435 ms |   C2 -> A tamponu -> C1
+  3384.437 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.3 ms)
+  3384.439 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.2 ms)
+  3384.442 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  3384.444 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.3 ms)
+  3384.446 ms |   Kurtarma: C1 geri çekilecek
+  3384.504 ms | C1 vazgeçti: 131 değeri atıldı
+  3384.508 ms | C1 A kilidini aldı
+  3384.510 ms | C1 tüketti A -> 139 (1/2)
+  3384.511 ms | C1 A kilidini bıraktı
+  3384.522 ms | P1 A kilidini aldı
+  3384.525 ms | P1 üretti 137 -> A (2/2)
+  3384.527 ms | P1 A kilidini bıraktı
+  3395.043 ms | P1 bekliyor: A tamponu dolu
+  3395.057 ms | C1 bekliyor: B tamponu dolu
+  3434.711 ms | KİLİTLENME #68: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.6 ms)
+  3434.714 ms |   C1 -> B tamponu -> C2
+  3434.716 ms |   C2 -> A tamponu -> C1
+  3434.718 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+  3434.720 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (140.5 ms)
+  3434.722 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+  3434.724 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.5 ms)
+  3434.726 ms |   Kurtarma: C2 geri çekilecek
+  3434.760 ms | C2 vazgeçti: 146 değeri atıldı
+  3434.763 ms | C2 B kilidini aldı
+  3434.764 ms | C2 tüketti B -> 150 (1/2)
+  3434.765 ms | C2 B kilidini bıraktı
+  3434.798 ms | P2 B kilidini aldı
+  3434.801 ms | P2 üretti 154 -> B (2/2)
+  3434.802 ms | P2 B kilidini bıraktı
+  3445.192 ms | P2 bekliyor: B tamponu dolu
+  3445.287 ms | C2 bekliyor: A tamponu dolu
+  3485.298 ms | KİLİTLENME #69: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+  3485.303 ms |   C1 -> B tamponu -> C2
+  3485.304 ms |   C2 -> A tamponu -> C1
+  3485.306 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.3 ms)
+  3485.309 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  3485.311 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.3 ms)
+  3485.313 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  3485.315 ms |   Kurtarma: C1 geri çekilecek
+  3485.391 ms | C1 vazgeçti: 139 değeri atıldı
+  3485.400 ms | C1 A kilidini aldı
+  3485.402 ms | C1 tüketti A -> 133 (1/2)
+  3485.404 ms | C1 A kilidini bıraktı
+  3485.417 ms | P1 A kilidini aldı
+  3485.423 ms | P1 üretti 141 -> A (2/2)
+  3485.425 ms | P1 A kilidini bıraktı
+  3495.682 ms | P1 bekliyor: A tamponu dolu
+  3495.701 ms | C1 bekliyor: B tamponu dolu
+  3535.771 ms | KİLİTLENME #70: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+  3535.776 ms |   C1 -> B tamponu -> C2
+  3535.778 ms |   C2 -> A tamponu -> C1
+  3535.780 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+  3535.783 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.6 ms)
+  3535.786 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  3535.788 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.5 ms)
+  3535.790 ms |   Kurtarma: C2 geri çekilecek
+  3535.816 ms | C2 vazgeçti: 150 değeri atıldı
+  3535.824 ms | C2 B kilidini aldı
+  3535.827 ms | C2 tüketti B -> 124 (1/2)
+  3535.829 ms | C2 B kilidini bıraktı
+  3535.853 ms | P2 B kilidini aldı
+  3535.856 ms | P2 üretti 158 -> B (2/2)
+  3535.859 ms | P2 B kilidini bıraktı
+  3546.431 ms | P2 bekliyor: B tamponu dolu
+  3546.452 ms | C2 bekliyor: A tamponu dolu
+  3586.473 ms | KİLİTLENME #71: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+  3586.477 ms |   C1 -> B tamponu -> C2
+  3586.479 ms |   C2 -> A tamponu -> C1
+  3586.481 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.8 ms)
+  3586.483 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  3586.485 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.8 ms)
+  3586.488 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  3586.489 ms |   Kurtarma: C1 geri çekilecek
+  3586.513 ms | C1 vazgeçti: 133 değeri atıldı
+  3586.521 ms | C1 A kilidini aldı
+  3586.523 ms | C1 tüketti A -> 137 (1/2)
+  3586.527 ms | C1 A kilidini bıraktı
+  3586.540 ms | C2 A kilidini aldı
+  3586.543 ms | C2 üretti 125 -> A (2/2)
+  3586.544 ms | C2 A kilidini bıraktı
+  3586.546 ms | C2 B kilidini aldı
+  3586.547 ms | C2 tüketti B -> 154 (1/2)
+  3586.548 ms | C2 B kilidini bıraktı
+  3586.583 ms | P2 B kilidini aldı
+  3586.588 ms | P2 üretti 162 -> B (2/2)
+  3586.590 ms | P2 B kilidini bıraktı
+  3596.898 ms | C1 bekliyor: B tamponu dolu
+  3596.919 ms | C2 bekliyor: A tamponu dolu
+  3596.928 ms | P2 bekliyor: B tamponu dolu
+  3636.875 ms | KİLİTLENME #72: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  3636.879 ms |   C1 -> B tamponu -> C2
+  3636.881 ms |   C2 -> A tamponu -> C1
+  3636.883 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (141.2 ms)
+  3636.885 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  3636.887 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  3636.889 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  3636.891 ms |   Kurtarma: C2 geri çekilecek
+  3636.932 ms | C2 vazgeçti: 154 değeri atıldı
+  3636.953 ms | C2 B kilidini aldı
+  3636.955 ms | C2 tüketti B -> 158 (1/2)
+  3636.956 ms | C2 B kilidini bıraktı
+  3636.967 ms | C1 B kilidini aldı
+  3636.972 ms | C1 üretti 138 -> B (2/2)
+  3636.974 ms | C1 B kilidini bıraktı
+  3636.978 ms | C1 A kilidini aldı
+  3636.980 ms | C1 tüketti A -> 141 (1/2)
+  3636.981 ms | C1 A kilidini bıraktı
+  3637.049 ms | P1 A kilidini aldı
+  3637.053 ms | P1 üretti 145 -> A (2/2)
+  3637.055 ms | P1 A kilidini bıraktı
+  3647.505 ms | C2 bekliyor: A tamponu dolu
+  3647.524 ms | P1 bekliyor: A tamponu dolu
+  3647.531 ms | C1 bekliyor: B tamponu dolu
+  3687.485 ms | KİLİTLENME #73: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  3687.488 ms |   C1 -> B tamponu -> C2
+  3687.490 ms |   C2 -> A tamponu -> C1
+  3687.492 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  3687.494 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.6 ms)
+  3687.496 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  3687.498 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  3687.500 ms |   Kurtarma: C1 geri çekilecek
+  3687.557 ms | C1 vazgeçti: 141 değeri atıldı
+  3687.560 ms | C1 A kilidini aldı
+  3687.561 ms | C1 tüketti A -> 125 (1/2)
+  3687.562 ms | C1 A kilidini bıraktı
+  3687.575 ms | P1 A kilidini aldı
+  3687.584 ms | P1 üretti 149 -> A (2/2)
+  3687.586 ms | P1 A kilidini bıraktı
+  3697.929 ms | P1 bekliyor: A tamponu dolu
+  3697.943 ms | C1 bekliyor: B tamponu dolu
+  3738.165 ms | KİLİTLENME #74: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.2 ms)
+  3738.170 ms |   C1 -> B tamponu -> C2
+  3738.171 ms |   C2 -> A tamponu -> C1
+  3738.173 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.2 ms)
+  3738.176 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (141.2 ms)
+  3738.178 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  3738.181 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.7 ms)
+  3738.183 ms |   Kurtarma: C2 geri çekilecek
+  3738.226 ms | C2 vazgeçti: 158 değeri atıldı
+  3738.231 ms | C2 B kilidini aldı
+  3738.247 ms | C2 tüketti B -> 162 (1/2)
+  3738.249 ms | C2 B kilidini bıraktı
+  3738.261 ms | P2 B kilidini aldı
+  3738.265 ms | P2 üretti 166 -> B (2/2)
+  3738.267 ms | P2 B kilidini bıraktı
+  3749.006 ms | C2 bekliyor: A tamponu dolu
+  3749.049 ms | P2 bekliyor: B tamponu dolu
+  3788.432 ms | KİLİTLENME #75: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.4 ms)
+  3788.436 ms |   C1 -> B tamponu -> C2
+  3788.437 ms |   C2 -> A tamponu -> C1
+  3788.439 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.5 ms)
+  3788.441 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.4 ms)
+  3788.443 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.5 ms)
+  3788.445 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.4 ms)
+  3788.447 ms |   Kurtarma: C1 geri çekilecek
+  3788.510 ms | C1 vazgeçti: 125 değeri atıldı
+  3788.514 ms | C1 A kilidini aldı
+  3788.516 ms | C1 tüketti A -> 145 (1/2)
+  3788.519 ms | C1 A kilidini bıraktı
+  3788.527 ms | P1 A kilidini aldı
+  3788.537 ms | P1 üretti 153 -> A (2/2)
+  3788.539 ms | P1 A kilidini bıraktı
+  3799.089 ms | P1 bekliyor: A tamponu dolu
+  3799.118 ms | C1 bekliyor: B tamponu dolu
+  3838.666 ms | KİLİTLENME #76: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.5 ms)
+  3838.671 ms |   C1 -> B tamponu -> C2
+  3838.672 ms |   C2 -> A tamponu -> C1
+  3838.674 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.6 ms)
+  3838.676 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (89.6 ms)
+  3838.678 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.6 ms)
+  3838.680 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (89.7 ms)
+  3838.682 ms |   Kurtarma: C2 geri çekilecek
+  3838.704 ms | C2 vazgeçti: 162 değeri atıldı
+  3838.741 ms | C2 B kilidini aldı
+  3838.744 ms | C2 tüketti B -> 138 (1/2)
+  3838.745 ms | C2 B kilidini bıraktı
+  3838.751 ms | P2 B kilidini aldı
+  3838.764 ms | P2 üretti 170 -> B (2/2)
+  3838.767 ms | P2 B kilidini bıraktı
+  3849.311 ms | C2 bekliyor: A tamponu dolu
+  3849.332 ms | P2 bekliyor: B tamponu dolu
+  3889.377 ms | KİLİTLENME #77: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+  3889.445 ms |   C1 -> B tamponu -> C2
+  3889.448 ms |   C2 -> A tamponu -> C1
+  3889.450 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.4 ms)
+  3889.454 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  3889.457 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.3 ms)
+  3889.460 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+  3889.462 ms |   Kurtarma: C1 geri çekilecek
+  3889.530 ms | C1 vazgeçti: 145 değeri atıldı
+  3889.534 ms | C1 A kilidini aldı
+  3889.536 ms | C1 tüketti A -> 149 (1/2)
+  3889.537 ms | C1 A kilidini bıraktı
+  3889.576 ms | C2 A kilidini aldı
+  3889.583 ms | C2 üretti 139 -> A (2/2)
+  3889.585 ms | C2 A kilidini bıraktı
+  3889.588 ms | C2 B kilidini aldı
+  3889.590 ms | C2 tüketti B -> 166 (1/2)
+  3889.592 ms | C2 B kilidini bıraktı
+  3889.598 ms | P2 B kilidini aldı
+  3889.608 ms | P2 üretti 174 -> B (2/2)
+  3889.611 ms | P2 B kilidini bıraktı
+  3899.715 ms | C1 bekliyor: B tamponu dolu
+  3900.353 ms | P2 bekliyor: B tamponu dolu
+  3900.385 ms | C2 bekliyor: A tamponu dolu
+  3939.906 ms | KİLİTLENME #78: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.5 ms)
+  3939.919 ms |   C1 -> B tamponu -> C2
+  3939.923 ms |   C2 -> A tamponu -> C1
+  3939.929 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (140.8 ms)
+  3939.936 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.6 ms)
+  3939.943 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  3939.950 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.6 ms)
+  3939.955 ms |   Kurtarma: C2 geri çekilecek
+  3940.082 ms | C2 vazgeçti: 166 değeri atıldı
+  3940.089 ms | C2 B kilidini aldı
+  3940.093 ms | C2 tüketti B -> 170 (1/2)
+  3940.097 ms | C2 B kilidini bıraktı
+  3940.109 ms | P2 B kilidini aldı
+  3940.147 ms | P2 üretti 178 -> B (2/2)
+  3940.155 ms | P2 B kilidini bıraktı
+  3950.974 ms | P2 bekliyor: B tamponu dolu
+  3951.030 ms | C2 bekliyor: A tamponu dolu
+  3990.719 ms | KİLİTLENME #79: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+  3990.733 ms |   C1 -> B tamponu -> C2
+  3990.738 ms |   C2 -> A tamponu -> C1
+  3990.745 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (191.7 ms)
+  3990.753 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.8 ms)
+  3990.760 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (91.0 ms)
+  3990.768 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+  3990.774 ms |   Kurtarma: C1 geri çekilecek
+  3990.925 ms | C1 vazgeçti: 149 değeri atıldı
+  3990.948 ms | C1 A kilidini aldı
+  3990.954 ms | C1 tüketti A -> 153 (1/2)
+  3990.960 ms | C1 A kilidini bıraktı
+  3990.991 ms | C2 A kilidini aldı
+  3991.025 ms | C2 üretti 171 -> A (2/2)
+  3991.034 ms | C2 A kilidini bıraktı
+  3991.055 ms | C2 B kilidini aldı
+  3991.062 ms | C2 tüketti B -> 174 (1/2)
+  3991.071 ms | C2 B kilidini bıraktı
+  3991.102 ms | P2 B kilidini aldı
+  3991.123 ms | P2 üretti 182 -> B (2/2)
+  3991.132 ms | P2 B kilidini bıraktı
+  4001.106 ms | C1 bekliyor: B tamponu dolu
+  4001.607 ms | P2 bekliyor: B tamponu dolu
+  4001.651 ms | C2 bekliyor: A tamponu dolu
+  4041.350 ms | KİLİTLENME #80: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+  4041.360 ms |   C1 -> B tamponu -> C2
+  4041.363 ms |   C2 -> A tamponu -> C1
+  4041.366 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (242.3 ms)
+  4041.371 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.8 ms)
+  4041.375 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.3 ms)
+  4041.380 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+  4041.383 ms |   Kurtarma: C2 geri çekilecek
+  4041.457 ms | C2 vazgeçti: 174 değeri atıldı
+  4041.466 ms | C2 B kilidini aldı
+  4041.469 ms | C2 tüketti B -> 178 (1/2)
+  4041.472 ms | C2 B kilidini bıraktı
+  4041.485 ms | C1 B kilidini aldı
+  4041.510 ms | C1 üretti 154 -> B (2/2)
+  4041.587 ms | C1 B kilidini bıraktı
+  4041.594 ms | C1 A kilidini aldı
+  4041.597 ms | C1 tüketti A -> 139 (1/2)
+  4041.600 ms | C1 A kilidini bıraktı
+  4041.619 ms | P1 A kilidini aldı
+  4041.626 ms | P1 üretti 157 -> A (2/2)
+  4041.628 ms | P1 A kilidini bıraktı
+  4051.730 ms | C2 bekliyor: A tamponu dolu
+  4052.220 ms | C1 bekliyor: B tamponu dolu
+  4052.239 ms | P1 bekliyor: A tamponu dolu
+  4091.740 ms | KİLİTLENME #81: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.5 ms)
+  4091.752 ms |   C1 -> B tamponu -> C2
+  4091.756 ms |   C2 -> A tamponu -> C1
+  4091.762 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.5 ms)
+  4091.769 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.2 ms)
+  4091.776 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.6 ms)
+  4091.783 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+  4091.789 ms |   Kurtarma: C1 geri çekilecek
+  4091.922 ms | C1 vazgeçti: 139 değeri atıldı
+  4091.930 ms | C1 A kilidini aldı
+  4091.934 ms | C1 tüketti A -> 171 (1/2)
+  4091.938 ms | C1 A kilidini bıraktı
+  4092.013 ms | P1 A kilidini aldı
+  4092.034 ms | P1 üretti 161 -> A (2/2)
+  4092.039 ms | P1 A kilidini bıraktı
+  4102.387 ms | P1 bekliyor: A tamponu dolu
+  4102.439 ms | C1 bekliyor: B tamponu dolu
+  4142.042 ms | KİLİTLENME #82: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.6 ms)
+  4142.055 ms |   C1 -> B tamponu -> C2
+  4142.060 ms |   C2 -> A tamponu -> C1
+  4142.066 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+  4142.074 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (140.5 ms)
+  4142.081 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.6 ms)
+  4142.088 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.4 ms)
+  4142.094 ms |   Kurtarma: C2 geri çekilecek
+  4142.209 ms | C2 vazgeçti: 178 değeri atıldı
+  4142.220 ms | C2 B kilidini aldı
+  4142.224 ms | C2 tüketti B -> 182 (1/2)
+  4142.229 ms | C2 B kilidini bıraktı
+  4142.266 ms | C1 B kilidini aldı
+  4142.282 ms | C1 üretti 172 -> B (2/2)
+  4142.287 ms | C1 B kilidini bıraktı
+  4142.298 ms | C1 A kilidini aldı
+  4142.302 ms | C1 tüketti A -> 157 (1/2)
+  4142.306 ms | C1 A kilidini bıraktı
+  4142.317 ms | P1 A kilidini aldı
+  4142.343 ms | P1 üretti 165 -> A (2/2)
+  4142.348 ms | P1 A kilidini bıraktı
+  4152.761 ms | P1 bekliyor: A tamponu dolu
+  4152.798 ms | C2 bekliyor: A tamponu dolu
+  4152.811 ms | C1 bekliyor: B tamponu dolu
+  4192.661 ms | KİLİTLENME #83: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.8 ms)
+  4192.671 ms |   C1 -> B tamponu -> C2
+  4192.675 ms |   C2 -> A tamponu -> C1
+  4192.680 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  4192.686 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (191.1 ms)
+  4192.692 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+  4192.697 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  4192.702 ms |   Kurtarma: C1 geri çekilecek
+  4192.786 ms | C1 vazgeçti: 157 değeri atıldı
+  4192.795 ms | C1 A kilidini aldı
+  4192.799 ms | C1 tüketti A -> 161 (1/2)
+  4192.802 ms | C1 A kilidini bıraktı
+  4192.858 ms | P1 A kilidini aldı
+  4192.875 ms | P1 üretti 169 -> A (2/2)
+  4192.879 ms | P1 A kilidini bıraktı
+  4203.113 ms | P1 bekliyor: A tamponu dolu
+  4203.137 ms | C1 bekliyor: B tamponu dolu
+  4243.066 ms | KİLİTLENME #84: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  4243.071 ms |   C1 -> B tamponu -> C2
+  4243.073 ms |   C2 -> A tamponu -> C1
+  4243.074 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  4243.077 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (241.5 ms)
+  4243.079 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+  4243.081 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.3 ms)
+  4243.083 ms |   Kurtarma: C2 geri çekilecek
+  4243.124 ms | C2 vazgeçti: 182 değeri atıldı
+  4243.191 ms | C2 B kilidini aldı
+  4243.193 ms | C2 tüketti B -> 154 (1/2)
+  4243.194 ms | C2 B kilidini bıraktı
+  4243.201 ms | P2 B kilidini aldı
+  4243.214 ms | P2 üretti 186 -> B (2/2)
+  4243.215 ms | P2 B kilidini bıraktı
+  4253.505 ms | P2 bekliyor: B tamponu dolu
+  4253.527 ms | C2 bekliyor: A tamponu dolu
+  4293.588 ms | KİLİTLENME #85: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+  4293.593 ms |   C1 -> B tamponu -> C2
+  4293.594 ms |   C2 -> A tamponu -> C1
+  4293.596 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.5 ms)
+  4293.599 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  4293.601 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.5 ms)
+  4293.603 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+  4293.605 ms |   Kurtarma: C1 geri çekilecek
+  4293.673 ms | C1 vazgeçti: 161 değeri atıldı
+  4293.679 ms | C1 A kilidini aldı
+  4293.680 ms | C1 tüketti A -> 165 (1/2)
+  4293.682 ms | C1 A kilidini bıraktı
+  4293.700 ms | P1 A kilidini aldı
+  4293.705 ms | P1 üretti 173 -> A (2/2)
+  4293.707 ms | P1 A kilidini bıraktı
+  4303.851 ms | P1 bekliyor: A tamponu dolu
+  4303.872 ms | C1 bekliyor: B tamponu dolu
+  4344.070 ms | KİLİTLENME #86: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.2 ms)
+  4344.077 ms |   C1 -> B tamponu -> C2
+  4344.079 ms |   C2 -> A tamponu -> C1
+  4344.081 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.2 ms)
+  4344.084 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.6 ms)
+  4344.087 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  4344.089 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.6 ms)
+  4344.091 ms |   Kurtarma: C2 geri çekilecek
+  4344.116 ms | C2 vazgeçti: 154 değeri atıldı
+  4344.125 ms | C2 B kilidini aldı
+  4344.127 ms | C2 tüketti B -> 172 (1/2)
+  4344.130 ms | C2 B kilidini bıraktı
+  4344.142 ms | C1 B kilidini aldı
+  4344.145 ms | C1 üretti 166 -> B (2/2)
+  4344.147 ms | C1 B kilidini bıraktı
+  4344.150 ms | C1 A kilidini aldı
+  4344.153 ms | C1 tüketti A -> 169 (1/2)
+  4344.155 ms | C1 A kilidini bıraktı
+  4344.159 ms | P1 A kilidini aldı
+  4344.171 ms | P1 üretti 177 -> A (2/2)
+  4344.173 ms | P1 A kilidini bıraktı
+  4354.616 ms | P1 bekliyor: A tamponu dolu
+  4354.648 ms | C2 bekliyor: A tamponu dolu
+  4354.657 ms | C1 bekliyor: B tamponu dolu
+  4394.474 ms | KİLİTLENME #87: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.8 ms)
+  4394.486 ms |   C1 -> B tamponu -> C2
+  4394.490 ms |   C2 -> A tamponu -> C1
+  4394.497 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  4394.505 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (141.0 ms)
+  4394.512 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+  4394.519 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  4394.525 ms |   Kurtarma: C1 geri çekilecek
+  4394.653 ms | C1 vazgeçti: 169 değeri atıldı
+  4394.660 ms | C1 A kilidini aldı
+  4394.664 ms | C1 tüketti A -> 173 (1/2)
+  4394.669 ms | C1 A kilidini bıraktı
+  4394.685 ms | C2 A kilidini aldı
+  4394.691 ms | C2 üretti 173 -> A (2/2)
+  4394.695 ms | C2 A kilidini bıraktı
+  4394.705 ms | C2 B kilidini aldı
+  4394.714 ms | C2 tüketti B -> 186 (1/2)
+  4394.718 ms | C2 B kilidini bıraktı
+  4394.739 ms | P2 B kilidini aldı
+  4394.768 ms | P2 üretti 190 -> B (2/2)
+  4394.774 ms | P2 B kilidini bıraktı
+  4405.558 ms | C1 bekliyor: B tamponu dolu
+  4405.615 ms | P2 bekliyor: B tamponu dolu
+  4405.634 ms | C2 bekliyor: A tamponu dolu
+  4445.250 ms | KİLİTLENME #88: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.6 ms)
+  4445.264 ms |   C1 -> B tamponu -> C2
+  4445.269 ms |   C2 -> A tamponu -> C1
+  4445.276 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.7 ms)
+  4445.284 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+  4445.292 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+  4445.403 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.8 ms)
+  4445.409 ms |   Kurtarma: C2 geri çekilecek
+  4445.594 ms | C2 vazgeçti: 186 değeri atıldı
+  4445.609 ms | C2 B kilidini aldı
+  4445.614 ms | C2 tüketti B -> 166 (1/2)
+  4445.619 ms | C2 B kilidini bıraktı
+  4445.665 ms | C1 B kilidini aldı
+  4445.692 ms | C1 üretti 174 -> B (2/2)
+  4445.700 ms | C1 B kilidini bıraktı
+  4445.716 ms | C1 A kilidini aldı
+  4445.721 ms | C1 tüketti A -> 177 (1/2)
+  4445.725 ms | C1 A kilidini bıraktı
+  4445.774 ms | P1 A kilidini aldı
+  4445.793 ms | P1 üretti 181 -> A (2/2)
+  4445.802 ms | P1 A kilidini bıraktı
+  4456.213 ms | C2 bekliyor: A tamponu dolu
+  4456.279 ms | P1 bekliyor: A tamponu dolu
+  4456.292 ms | C1 bekliyor: B tamponu dolu
+  4495.980 ms | KİLİTLENME #89: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+  4495.995 ms |   C1 -> B tamponu -> C2
+  4496.001 ms |   C2 -> A tamponu -> C1
+  4496.008 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.7 ms)
+  4496.018 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.4 ms)
+  4496.027 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.7 ms)
+  4496.035 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.8 ms)
+  4496.043 ms |   Kurtarma: C1 geri çekilecek
+  4496.144 ms | C1 vazgeçti: 177 değeri atıldı
+  4496.156 ms | C1 A kilidini aldı
+  4496.160 ms | C1 tüketti A -> 173 (1/2)
+  4496.163 ms | C1 A kilidini bıraktı
+  4496.179 ms | C2 A kilidini aldı
+  4496.190 ms | C2 üretti 167 -> A (2/2)
+  4496.196 ms | C2 A kilidini bıraktı
+  4496.208 ms | C2 B kilidini aldı
+  4496.211 ms | C2 tüketti B -> 190 (1/2)
+  4496.215 ms | C2 B kilidini bıraktı
+  4496.222 ms | P2 B kilidini aldı
+  4496.240 ms | P2 üretti 194 -> B (2/2)
+  4496.243 ms | P2 B kilidini bıraktı
+  4506.690 ms | P2 bekliyor: B tamponu dolu
+  4506.722 ms | C1 bekliyor: B tamponu dolu
+  4506.730 ms | C2 bekliyor: A tamponu dolu
+  4546.527 ms | KİLİTLENME #90: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.8 ms)
+  4546.539 ms |   C1 -> B tamponu -> C2
+  4546.544 ms |   C2 -> A tamponu -> C1
+  4546.550 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.3 ms)
+  4546.557 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.9 ms)
+  4546.564 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.8 ms)
+  4546.571 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.8 ms)
+  4546.577 ms |   Kurtarma: C2 geri çekilecek
+  4546.700 ms | C2 vazgeçti: 190 değeri atıldı
+  4546.707 ms | C2 B kilidini aldı
+  4546.711 ms | C2 tüketti B -> 174 (1/2)
+  4546.715 ms | C2 B kilidini bıraktı
+  4546.775 ms | C1 B kilidini aldı
+  4546.800 ms | C1 üretti 174 -> B (2/2)
+  4546.806 ms | C1 B kilidini bıraktı
+  4546.815 ms | C1 A kilidini aldı
+  4546.819 ms | C1 tüketti A -> 181 (1/2)
+  4546.823 ms | C1 A kilidini bıraktı
+  4546.867 ms | P1 A kilidini aldı
+  4546.872 ms | P1 üretti 185 -> A (2/2)
+  4546.876 ms | P1 A kilidini bıraktı
+  4557.389 ms | C2 bekliyor: A tamponu dolu
+  4557.445 ms | P1 bekliyor: A tamponu dolu
+  4557.463 ms | C1 bekliyor: B tamponu dolu
+  4597.388 ms | KİLİTLENME #91: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.9 ms)
+  4597.401 ms |   C1 -> B tamponu -> C2
+  4597.406 ms |   C2 -> A tamponu -> C1
+  4597.412 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  4597.419 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.7 ms)
+  4597.426 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  4597.432 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  4597.438 ms |   Kurtarma: C1 geri çekilecek
+  4597.581 ms | C1 vazgeçti: 181 değeri atıldı
+  4597.590 ms | C1 A kilidini aldı
+  4597.594 ms | C1 tüketti A -> 167 (1/2)
+  4597.598 ms | C1 A kilidini bıraktı
+  4597.633 ms | P1 A kilidini aldı
+  4597.665 ms | P1 üretti 189 -> A (2/2)
+  4597.671 ms | P1 A kilidini bıraktı
+  4608.249 ms | P1 bekliyor: A tamponu dolu
+  4608.299 ms | C1 bekliyor: B tamponu dolu
+  4647.642 ms | KİLİTLENME #92: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.3 ms)
+  4647.655 ms |   C1 -> B tamponu -> C2
+  4647.660 ms |   C2 -> A tamponu -> C1
+  4647.667 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.4 ms)
+  4647.675 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (141.0 ms)
+  4647.683 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.4 ms)
+  4647.690 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.3 ms)
+  4647.696 ms |   Kurtarma: C2 geri çekilecek
+  4647.880 ms | C2 vazgeçti: 174 değeri atıldı
+  4647.896 ms | C2 B kilidini aldı
+  4647.901 ms | C2 tüketti B -> 194 (1/2)
+  4647.907 ms | C2 B kilidini bıraktı
+  4647.937 ms | P2 B kilidini aldı
+  4647.953 ms | P2 üretti 198 -> B (2/2)
+  4647.958 ms | P2 B kilidini bıraktı
+  4658.559 ms | C2 bekliyor: A tamponu dolu
+  4658.616 ms | P2 bekliyor: B tamponu dolu
+  4698.014 ms | KİLİTLENME #93: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.4 ms)
+  4698.027 ms |   C1 -> B tamponu -> C2
+  4698.032 ms |   C2 -> A tamponu -> C1
+  4698.038 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (89.8 ms)
+  4698.046 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.4 ms)
+  4698.054 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (89.8 ms)
+  4698.061 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.5 ms)
+  4698.068 ms |   Kurtarma: C1 geri çekilecek
+  4698.227 ms | C1 vazgeçti: 167 değeri atıldı
+  4698.241 ms | C1 A kilidini aldı
+  4698.245 ms | C1 tüketti A -> 185 (1/2)
+  4698.250 ms | C1 A kilidini bıraktı
+  4698.336 ms | C2 A kilidini aldı
+  4698.420 ms | C2 üretti 195 -> A (2/2)
+  4698.426 ms | C2 A kilidini bıraktı
+  4698.440 ms | C2 B kilidini aldı
+  4698.446 ms | C2 tüketti B -> 174 (1/2)
+  4698.453 ms | C2 B kilidini bıraktı
+  4698.463 ms | P2 B kilidini aldı
+  4698.475 ms | P2 üretti 202 -> B (2/2)
+  4698.483 ms | P2 B kilidini bıraktı
+  4708.708 ms | C2 bekliyor: A tamponu dolu
+  4708.765 ms | P2 bekliyor: B tamponu dolu
+  4708.804 ms | C1 bekliyor: B tamponu dolu
+  4748.561 ms | KİLİTLENME #94: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+  4748.574 ms |   C1 -> B tamponu -> C2
+  4748.578 ms |   C2 -> A tamponu -> C1
+  4748.584 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (140.3 ms)
+  4748.592 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (39.8 ms)
+  4748.598 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (39.8 ms)
+  4748.605 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (39.9 ms)
+  4748.610 ms |   Kurtarma: C2 geri çekilecek
+  4748.747 ms | C2 vazgeçti: 174 değeri atıldı
+  4748.755 ms | C2 B kilidini aldı
+  4748.758 ms | C2 tüketti B -> 198 (1/2)
+  4748.762 ms | C2 B kilidini bıraktı
+  4748.780 ms | P2 B kilidini aldı
+  4748.818 ms | P2 üretti 206 -> B (2/2)
+  4748.827 ms | P2 B kilidini bıraktı
+  4759.120 ms | P2 bekliyor: B tamponu dolu
+  4759.189 ms | C2 bekliyor: A tamponu dolu
+  4799.359 ms | KİLİTLENME #95: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.2 ms)
+  4799.372 ms |   C1 -> B tamponu -> C2
+  4799.376 ms |   C2 -> A tamponu -> C1
+  4799.382 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (191.1 ms)
+  4799.390 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.3 ms)
+  4799.396 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.6 ms)
+  4799.403 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.2 ms)
+  4799.409 ms |   Kurtarma: C1 geri çekilecek
+  4799.530 ms | C1 vazgeçti: 185 değeri atıldı
+  4799.545 ms | C1 A kilidini aldı
+  4799.550 ms | C1 tüketti A -> 189 (1/2)
+  4799.554 ms | C1 A kilidini bıraktı
+  4799.581 ms | P1 A kilidini aldı
+  4799.589 ms | P1 üretti 193 -> A (2/2)
+  4799.596 ms | P1 A kilidini bıraktı
+  4809.764 ms | C1 bekliyor: B tamponu dolu
+  4810.322 ms | P1 bekliyor: A tamponu dolu
+  4849.919 ms | KİLİTLENME #96: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+  4849.932 ms |   C1 -> B tamponu -> C2
+  4849.937 ms |   C2 -> A tamponu -> C1
+  4849.943 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.6 ms)
+  4849.951 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (90.8 ms)
+  4849.958 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.2 ms)
+  4849.965 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (90.8 ms)
+  4849.970 ms |   Kurtarma: C2 geri çekilecek
+  4850.112 ms | C2 vazgeçti: 198 değeri atıldı
+  4850.126 ms | C2 B kilidini aldı
+  4850.131 ms | C2 tüketti B -> 202 (1/2)
+  4850.135 ms | C2 B kilidini bıraktı
+  4850.237 ms | P2 B kilidini aldı
+  4850.256 ms | P2 üretti 210 -> B (2/2)
+  4850.262 ms | P2 B kilidini bıraktı
+  4860.503 ms | C2 bekliyor: A tamponu dolu
+  4860.564 ms | P2 bekliyor: B tamponu dolu
+  4900.547 ms | KİLİTLENME #97: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+  4900.561 ms |   C1 -> B tamponu -> C2
+  4900.565 ms |   C2 -> A tamponu -> C1
+  4900.572 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (90.2 ms)
+  4900.580 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  4900.588 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (90.8 ms)
+  4900.595 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+  4900.601 ms |   Kurtarma: C1 geri çekilecek
+  4900.736 ms | C1 vazgeçti: 189 değeri atıldı
+  4900.751 ms | C1 A kilidini aldı
+  4900.756 ms | C1 tüketti A -> 195 (1/2)
+  4900.760 ms | C1 A kilidini bıraktı
+  4900.778 ms | C2 A kilidini aldı
+  4900.820 ms | C2 üretti 203 -> A (2/2)
+  4900.830 ms | C2 A kilidini bıraktı
+  4900.836 ms | C2 B kilidini aldı
+  4900.847 ms | C2 tüketti B -> 206 (1/2)
+  4900.852 ms | C2 B kilidini bıraktı
+  4900.878 ms | P2 B kilidini aldı
+  4900.899 ms | P2 üretti 214 -> B (2/2)
+  4900.905 ms | P2 B kilidini bıraktı
+  4911.325 ms | C1 bekliyor: B tamponu dolu
+  4911.368 ms | P2 bekliyor: B tamponu dolu
+  4911.384 ms | C2 bekliyor: A tamponu dolu
+  4951.371 ms | KİLİTLENME #98: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.0 ms)
+  4951.385 ms |   C1 -> B tamponu -> C2
+  4951.390 ms |   C2 -> A tamponu -> C1
+  4951.397 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (141.1 ms)
+  4951.406 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (40.0 ms)
+  4951.414 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  4951.422 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.0 ms)
+  4951.429 ms |   Kurtarma: C2 geri çekilecek
+  4951.551 ms | C2 vazgeçti: 206 değeri atıldı
+  4951.559 ms | C2 B kilidini aldı
+  4951.563 ms | C2 tüketti B -> 210 (1/2)
+  4951.567 ms | C2 B kilidini bıraktı
+  4951.668 ms | P2 B kilidini aldı
+  4951.686 ms | P2 üretti 218 -> B (2/2)
+  4951.691 ms | P2 B kilidini bıraktı
+  4961.949 ms | C2 bekliyor: A tamponu dolu
+  4962.005 ms | P2 bekliyor: B tamponu dolu
+  5000.776 ms | KİLİTLENME #99: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 38.8 ms)
+  5000.797 ms |   C1 -> B tamponu -> C2
+  5000.805 ms |   C2 -> A tamponu -> C1
+  5000.814 ms |   P1 bloke: tuttuğu -, beklediği A tamponunda yer (190.5 ms)
+  5000.826 ms |   P2 bloke: tuttuğu -, beklediği B tamponunda yer (38.8 ms)
+  5000.834 ms |   C1 bloke: tuttuğu -, beklediği B tamponunda yer (89.5 ms)
+  5000.841 ms |   C2 bloke: tuttuğu -, beklediği A tamponunda yer (38.9 ms)
+  5000.848 ms |   Kurtarma: C1 geri çekilecek
+
+İşçi | üretilen | tüketilen | tamamlanan | bekleme | bloke_ms | kilit_ms | dolu_ms | boş_ms | çekişme | geri_çekilme
+ISCI P1 49 0 0 47 4479.424 0.055 4479.370 0.000 1 0
+ISCI P2 55 0 0 53 4413.672 0.000 4413.672 0.000 0 0
+ISCI C1 21 71 21 71 4258.408 0.027 4247.788 10.593 1 0
+ISCI C2 24 74 24 74 4221.176 0.000 4210.673 10.504 0 0
+TAMPON A eklenen=73 çıkan=71 kalan=2 kapasite=2 çekişme=1 en_uzun_kuyruk=0
+TAMPON B eklenen=76 çıkan=74 kalan=2 kapasite=2 çekişme=1 en_uzun_kuyruk=0
+ÖZET süre_s=5.001 üretilen=149 tüketilen=145 tamamlanan=45 verim=9.00 bekleme=245 ort_ms=70.9089 bloke_ms=17372.680 bloke_yüzde=86.84 çekişme=2 cpu_yüzde=0.00 kilitlenme=99 kilitlenme_dk=1187.69 çözülen=99 tespit_ms=39.61 tarama=99 atılan=98 uzun_bloke=0 denge=OK

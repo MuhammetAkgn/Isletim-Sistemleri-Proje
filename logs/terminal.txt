@@ -1,0 +1,97 @@
+$ ./sistem config/deney1.txt logs/deney1.txt
+Çalışıyor: config/deney1.txt, 60 saniye
+ÖZET süre_s=60.001 üretilen=11416 tüketilen=11415 tamamlanan=11413 verim=190.21 bekleme=321 ort_ms=0.1631 bloke_ms=52.364 bloke_yüzde=0.02 çekişme=220 cpu_yüzde=2.19 kilitlenme=0 kilitlenme_dk=0.00 çözülen=0 tespit_ms=0.00 tarama=1188 atılan=0 uzun_bloke=0 denge=OK
+
+$ ./sistem config/deney2.txt logs/deney2.txt
+Çalışıyor: config/deney2.txt, 60 saniye
+ÖZET süre_s=60.001 üretilen=57018 tüketilen=56999 tamamlanan=56989 verim=949.80 bekleme=13993 ort_ms=0.1824 bloke_ms=2552.380 bloke_yüzde=0.21 çekişme=11826 cpu_yüzde=10.78 kilitlenme=0 kilitlenme_dk=0.00 çözülen=0 tespit_ms=0.00 tarama=1189 atılan=0 uzun_bloke=0 denge=OK
+
+$ ./sistem config/deney3.txt logs/deney3.txt
+Çalışıyor: config/deney3.txt, 60 saniye
+KİLİTLENME #1: döngüsel bekleme tespit edildi (2 işçi döngüde, 9 işçi bloke, gecikme 18.8 ms)
+  C1 -> B kilidi -> C2
+  C2 -> A kilidi -> C1
+  P1 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (19.5 ms)
+  P2 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (19.5 ms)
+  P3 bloke: tuttuğu -, beklediği B kilidi, sahibi C2 (18.9 ms)
+  P4 bloke: tuttuğu -, beklediği B kilidi, sahibi C2 (18.8 ms)
+  C1 bloke: tuttuğu A, beklediği B kilidi, sahibi C2 (19.5 ms)
+  C2 bloke: tuttuğu B, beklediği A kilidi, sahibi C1 (18.8 ms)
+  C3 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (19.5 ms)
+  C4 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (29.6 ms)
+  C5 bloke: tuttuğu -, beklediği B kilidi, sahibi C2 (18.9 ms)
+  Kurtarma: C1 geri çekilecek
+KİLİTLENME #2: döngüsel bekleme tespit edildi (2 işçi döngüde, 9 işçi bloke, gecikme 29.3 ms)
+  C1 -> B kilidi -> C2
+  C2 -> A kilidi -> C1
+  P1 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (39.2 ms)
+  P2 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (39.2 ms)
+  P3 bloke: tuttuğu -, beklediği B kilidi, sahibi C2 (69.7 ms)
+  P4 bloke: tuttuğu -, beklediği B kilidi, sahibi C2 (39.2 ms)
+  C1 bloke: tuttuğu A, beklediği B kilidi, sahibi C2 (29.4 ms)
+  C2 bloke: tuttuğu B, beklediği A kilidi, sahibi C1 (39.2 ms)
+  C3 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (39.2 ms)
+  C4 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (39.2 ms)
+  C5 bloke: tuttuğu -, beklediği B kilidi, sahibi C2 (69.7 ms)
+  Kurtarma: C2 geri çekilecek
+KİLİTLENME #3: döngüsel bekleme tespit edildi (2 işçi döngüde, 9 işçi bloke, gecikme 28.7 ms)
+  C1 -> B kilidi -> C2
+  C2 -> A kilidi -> C1
+  P1 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (90.0 ms)
+  P2 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (89.9 ms)
+  P3 bloke: tuttuğu -, beklediği B kilidi, sahibi C2 (28.9 ms)
+  P4 bloke: tuttuğu -, beklediği B kilidi, sahibi C2 (28.9 ms)
+  C1 bloke: tuttuğu A, beklediği B kilidi, sahibi C2 (29.0 ms)
+  C2 bloke: tuttuğu B, beklediği A kilidi, sahibi C1 (29.2 ms)
+  C3 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (90.1 ms)
+  C4 bloke: tuttuğu -, beklediği A kilidi, sahibi C1 (90.2 ms)
+  C5 bloke: tuttuğu -, beklediği B kilidi, sahibi C2 (29.1 ms)
+  Kurtarma: C1 geri çekilecek
+Sonraki kilitlenmeler yalnızca günlüğe yazılacak.
+ÖZET süre_s=60.001 üretilen=3771 tüketilen=3762 tamamlanan=3761 verim=62.68 bekleme=6775 ort_ms=66.1319 bloke_ms=448043.821 bloke_yüzde=82.97 çekişme=6563 cpu_yüzde=2.01 kilitlenme=1184 kilitlenme_dk=1183.99 çözülen=1184 tespit_ms=29.33 tarama=1185 atılan=0 uzun_bloke=0 denge=OK
+
+$ ./sistem config/deney4.txt logs/deney4.txt
+Çalışıyor: config/deney4.txt, 60 saniye
+ÖZET süre_s=60.001 üretilen=4738 tüketilen=4738 tamamlanan=4738 verim=78.97 bekleme=5067 ort_ms=108.5843 bloke_ms=550196.775 bloke_yüzde=65.50 çekişme=3228 cpu_yüzde=2.92 kilitlenme=0 kilitlenme_dk=0.00 çözülen=0 tespit_ms=0.00 tarama=1188 atılan=0 uzun_bloke=0 denge=OK
+
+$ ./sistem config/deney5.txt logs/deney5.txt
+Çalışıyor: config/deney5.txt, 60 saniye
+ÖZET süre_s=60.001 üretilen=3472 tüketilen=3472 tamamlanan=3470 verim=57.83 bekleme=3506 ort_ms=160.6981 bloke_ms=563407.404 bloke_yüzde=78.25 çekişme=412 cpu_yüzde=2.29 kilitlenme=0 kilitlenme_dk=0.00 çözülen=0 tespit_ms=0.00 tarama=1188 atılan=0 uzun_bloke=45 denge=OK
+
+$ ./sistem config/deney3-normal.txt logs/deney3-normal.txt
+Çalışıyor: config/deney3-normal.txt, 60 saniye
+ÖZET süre_s=60.001 üretilen=24868 tüketilen=24858 tamamlanan=24853 verim=414.21 bekleme=17786 ort_ms=5.5418 bloke_ms=98566.677 bloke_yüzde=18.25 çekişme=2382 cpu_yüzde=6.54 kilitlenme=0 kilitlenme_dk=0.00 çözülen=0 tespit_ms=0.00 tarama=1188 atılan=0 uzun_bloke=0 denge=OK
+
+$ ./sistem config/tampon-kilitlenme.txt logs/tampon-kilitlenme.txt
+Çalışıyor: config/tampon-kilitlenme.txt, 5 saniye
+KİLİTLENME #1: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 18.9 ms)
+  C1 -> B tamponu -> C2
+  C2 -> A tamponu -> C1
+  P1 bloke: tuttuğu -, beklediği A tamponunda yer (8.3 ms)
+  P2 bloke: tuttuğu -, beklediği B tamponunda yer (8.3 ms)
+  C1 bloke: tuttuğu -, beklediği B tamponunda yer (19.0 ms)
+  C2 bloke: tuttuğu -, beklediği A tamponunda yer (19.0 ms)
+  Kurtarma: C1 geri çekilecek
+KİLİTLENME #2: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 40.1 ms)
+  C1 -> B tamponu -> C2
+  C2 -> A tamponu -> C1
+  P1 bloke: tuttuğu -, beklediği A tamponunda yer (40.1 ms)
+  P2 bloke: tuttuğu -, beklediği B tamponunda yer (59.2 ms)
+  C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  C2 bloke: tuttuğu -, beklediği A tamponunda yer (69.9 ms)
+  Kurtarma: C2 geri çekilecek
+KİLİTLENME #3: döngüsel bekleme tespit edildi (2 işçi döngüde, 4 işçi bloke, gecikme 39.7 ms)
+  C1 -> B tamponu -> C2
+  C2 -> A tamponu -> C1
+  P1 bloke: tuttuğu -, beklediği A tamponunda yer (39.8 ms)
+  P2 bloke: tuttuğu -, beklediği B tamponunda yer (110.1 ms)
+  C1 bloke: tuttuğu -, beklediği B tamponunda yer (40.1 ms)
+  C2 bloke: tuttuğu -, beklediği A tamponunda yer (40.2 ms)
+  Kurtarma: C1 geri çekilecek
+Sonraki kilitlenmeler yalnızca günlüğe yazılacak.
+ÖZET süre_s=5.001 üretilen=149 tüketilen=145 tamamlanan=45 verim=9.00 bekleme=245 ort_ms=70.9089 bloke_ms=17372.680 bloke_yüzde=86.84 çekişme=2 cpu_yüzde=0.00 kilitlenme=99 kilitlenme_dk=1187.69 çözülen=99 tespit_ms=39.61 tarama=99 atılan=98 uzun_bloke=0 denge=OK
+
+$ ./sistem config/ornek.txt logs/ornek.txt
+Çalışıyor: config/ornek.txt, 20 saniye
+ÖZET süre_s=20.001 üretilen=15805 tüketilen=15782 tamamlanan=15779 verim=788.92 bekleme=9153 ort_ms=4.3577 bloke_ms=39885.746 bloke_yüzde=33.24 çekişme=1810 cpu_yüzde=11.25 kilitlenme=0 kilitlenme_dk=0.00 çözülen=0 tespit_ms=0.00 tarama=394 atılan=0 uzun_bloke=0 denge=OK
+
